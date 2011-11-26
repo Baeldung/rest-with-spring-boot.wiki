@@ -6,11 +6,10 @@ It focuses on topics such as: <br/>
 - usage of new concepts introduced with **Spring 3.1** <br/>
 - **Spring MVC** for the REST web service <br/>
 - Security of the REST web service with **Spring Security 3.1** <br/>
-- **Basic and Digest authentication** for the same URI mapping of the RESTful service <br/>
-- REST **Discoverability** and **HATEOAS** <br/>
+- [**Basic and Digest authentication** for the same URI mapping of the RESTful service](http://www.baeldung.com/2011/11/20/basic-and-digest-authentication-for-a-restful-service-with-spring-security-3-1/)
+- [REST **Discoverability** and **HATEOAS**](http://www.baeldung.com/2011/11/13/rest-service-discoverability-with-spring-part-5/)
 - REST advanced **content type** negotiation <br/>
-- **Integration testing** of the REST service <br/>
-
+- [**Integration testing** of the REST service](http://www.baeldung.com/2011/10/13/integration-testing-a-rest-api/) <br/>
 
 ## TECHNOLOGY STACK
 
@@ -79,8 +78,7 @@ Implementation of a RESTfull web API, using:  <br/>
 * [Building a RESTful Web Service with Spring 3.1 and Java based Configuration, part 2](http://www.baeldung.com/2011/10/25/building-a-restful-web-service-with-spring-3-1-and-java-based-configuration-part-2/)
 * [Securing a RESTful Web Service with Spring Security 3.1, part 3](http://www.baeldung.com/2011/10/31/securing-a-restful-web-service-with-spring-security-3-1-part-3/)
 * [RESTful Web Service Discoverability, part 4](http://www.baeldung.com/2011/11/06/restful-web-service-discoverability-part-4/)
-* [REST Service Discoverability with Spring, part 5](http://www.baeldung.com/2011/11/13/rest-service-discoverability-with-spring-part-5/)
-* [Basic and Digest authentication for a RESTful Service with Spring Security 3.1, part 6](http://www.baeldung.com/2011/11/20/basic-and-digest-authentication-for-a-restful-service-with-spring-security-3-1/)
+
 
 
 
