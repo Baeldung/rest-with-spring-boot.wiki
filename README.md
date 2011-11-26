@@ -72,14 +72,10 @@ Implementation of a RESTfull web API, using:  <br/>
 ]
 
 
-## BLOG DISCUSSIONS (backed by this project)
+## ADDITIONAL BLOG DISCUSSIONS (backed by this project)
 ===================
 
 * [How to set up Integration Testing with the Maven Cargo plugin](http://www.baeldung.com/2011/10/16/how-to-set-up-integration-testing-with-the-maven-cargo-plugin/)
-
-
-
-
 
 
 
