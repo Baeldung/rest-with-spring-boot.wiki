@@ -1,3 +1,11 @@
+## Brief Description
+The project is meant to be a Proof of Concept implementation of a RESTful web service. It focuses on topics such as: 
+- Java based Spring Configuration
+- usage of new concepts introduced with Spring 3.1
+- Spring MVC for the REST web service
+- Security of the REST web service with Spring Security 3.1
+- 
+
 
 ## TECHNOLOGY STACK
 ===================
