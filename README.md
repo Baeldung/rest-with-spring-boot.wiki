@@ -1,71 +1,55 @@
 ## Brief Description
-The project is meant to be a Proof of Concept implementation of a RESTful web service. It focuses on topics such as: 
-- Java based Spring Configuration
-- usage of new concepts introduced with Spring 3.1
-- Spring MVC for the REST web service
-- Security of the REST web service with Spring Security 3.1
-- 
+
+The project is meant to be a Proof of Concept implementation of a RESTful web service. <br/>
+It focuses on topics such as: <br/>
+- Java based Spring Configuration <br/>
+- usage of new concepts introduced with **Spring 3.1** <br/>
+- Spring MVC for the REST web service <br/>
+- Security of the REST web service with Spring Security 3.1 <br/>
+- Basic and Digest authentication for the same URI mapping of the RESTful service <br/>
+- REST Discoverability and HATEOAS <br/>
+- REST advanced content type negotiation <br/>
+- Integration testing of the REST service <br/>
 
 
 ## TECHNOLOGY STACK
-===================
 
-Implementation of a RESTfull web API, using: 
- * Spring 3.1 and Jackson
- * Hibernate 3.6
- * testing: Junit, Mockito, Hamcrest, Apache HTTP client
+Implementation of a RESTfull web API, using:  <br/>
+- Spring 3.1 with Jackson, jaxb <br/>
+- Hibernate 3.6 (to be moved to Hibernate 4.0 soon) <br/>
+- Testing: Junit, Mockito, Hamcrest, rest-assured <br/>
 
 
 
 ## REST WEB API
-===============
 
-**GET /api/helloWorld/{id}**
+**GET /api/helloWorld/{id}** <br/>
+\-  http response codes: *200, 404, 500* <br/>
+\- json (request/response): none/single resource <br/>
+\- retrieves the resource by id <br/>
 
-\-  http response codes: *200, 404, 500*
+**POST /api/helloWorld** <br/>
+\- http response codes: *201, 415, 500* <br/>
+\- json (request/response): single resource/none <br/>
+\- creates a new resource <br/>
 
-\- json (request/response): none/single resource
+**PUT /api/helloWorld** <br/>
+\- http response codes: *200, 400, 404, 500* <br/>
+\- json (request/response): single resource/none <br/>
+\- updates an existing resource <br/>
 
-\- retrieves the resource by id
+**DELETE /api/helloWorld/{id}** <br/>
+\- http response codes: *200, 404, 500* <br/>
+\- json (request/response): none/none <br/>
+\-  delete an existing resource by id <br/>
 
-
-**POST /api/helloWorld**
-\- http response codes: *201, 415, 500*
-
-\- json (request/response): single resource/none
-
-\- creates a new resource
-
-
-**PUT /api/helloWorld**
-
-\- http response codes: *200, 400, 404, 500*
-
-\- json (request/response): single resource/none
-
-\- updates an existing resource
-
-**DELETE /api/helloWorld/{id}**
-
-\- http response codes: *200, 404, 500*
-
-\- json (request/response): none/none
-
-\-  delete an existing resource by id
+**GET /api/helloWorld** <br/>
+\- http response codes: *200, 500* <br/>
+\- json (request/response): none/multiple resources <br/>
+\- retrieves all resources of that type <br/>
 
 
-**GET /api/helloWorld**
-
-\- http response codes: *200, 500*
-
-\- json (request/response): none/multiple resources
-
-\- retrieves all resources of that type
-
-
-
-JSON payloads
--------------
+### JSON payloads <br/>
 
 - single resource:
 {
