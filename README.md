@@ -11,6 +11,8 @@ It focuses on topics such as: <br/>
 - [Implementation of Discoverability with Spring](http://www.baeldung.com/2011/11/13/rest-service-discoverability-with-spring-part-5/) <br/>
 - REST advanced **content type** negotiation <br/>
 - [**Integration testing** of the REST service](http://www.baeldung.com/2011/10/13/integration-testing-a-rest-api/) <br/>
+- [Comprehensive unit testing of the web tier, focusing on relevant behaviors to avoid brittleness](http://www.baeldung.com/2011/10/02/testing-the-service-layer/) <br/>
+
 
 
 ## TECHNOLOGY STACK
@@ -73,8 +75,6 @@ Implementation of a RESTfull web API, using:  <br/>
 ## BLOG DISCUSSIONS (backed by this project)
 ===================
 
-* [How to avoid brittle tests when testing the Service Layer](http://www.baeldung.com/2011/10/02/testing-the-service-layer/)
-* [Introduction to Java integration testing for a REST API](http://www.baeldung.com/2011/10/13/integration-testing-a-rest-api/)
 * [How to set up Integration Testing with the Maven Cargo plugin](http://www.baeldung.com/2011/10/16/how-to-set-up-integration-testing-with-the-maven-cargo-plugin/)
 
 
