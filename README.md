@@ -7,9 +7,11 @@ It focuses on topics such as: <br/>
 - **Spring MVC** for the REST web service <br/>
 - Security of the REST web service with **Spring Security 3.1** <br/>
 - [**Basic and Digest authentication** for the same URI mapping of the RESTful service](http://www.baeldung.com/2011/11/20/basic-and-digest-authentication-for-a-restful-service-with-spring-security-3-1/)
-- [REST **Discoverability** and **HATEOAS**](http://www.baeldung.com/2011/11/13/rest-service-discoverability-with-spring-part-5/)
+- [Driving API discoverability with integration test ](http://www.baeldung.com/2011/11/06/restful-web-service-discoverability-part-4/) <br/>
+- [Implementation of Discoverability with Spring](http://www.baeldung.com/2011/11/13/rest-service-discoverability-with-spring-part-5/) <br/>
 - REST advanced **content type** negotiation <br/>
 - [**Integration testing** of the REST service](http://www.baeldung.com/2011/10/13/integration-testing-a-rest-api/) <br/>
+
 
 ## TECHNOLOGY STACK
 
@@ -77,7 +79,7 @@ Implementation of a RESTfull web API, using:  <br/>
 * [Bootstrapping a web application with Spring 3.1 and Java based Configuration, part 1](http://www.baeldung.com/2011/10/20/bootstraping-a-web-application-with-spring-3-1-and-java-based-configuration-part-1/)
 * [Building a RESTful Web Service with Spring 3.1 and Java based Configuration, part 2](http://www.baeldung.com/2011/10/25/building-a-restful-web-service-with-spring-3-1-and-java-based-configuration-part-2/)
 * [Securing a RESTful Web Service with Spring Security 3.1, part 3](http://www.baeldung.com/2011/10/31/securing-a-restful-web-service-with-spring-security-3-1-part-3/)
-* [RESTful Web Service Discoverability, part 4](http://www.baeldung.com/2011/11/06/restful-web-service-discoverability-part-4/)
+
 
 
 
