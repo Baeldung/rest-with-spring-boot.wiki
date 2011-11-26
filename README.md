@@ -4,20 +4,20 @@ The project is meant to be a Proof of Concept implementation of a RESTful web se
 It focuses on topics such as: <br/>
 - Java based Spring Configuration <br/>
 - usage of new concepts introduced with **Spring 3.1** <br/>
-- Spring MVC for the REST web service <br/>
-- Security of the REST web service with Spring Security 3.1 <br/>
-- Basic and Digest authentication for the same URI mapping of the RESTful service <br/>
-- REST Discoverability and HATEOAS <br/>
-- REST advanced content type negotiation <br/>
-- Integration testing of the REST service <br/>
+- **Spring MVC** for the REST web service <br/>
+- Security of the REST web service with **Spring Security 3.1** <br/>
+- **Basic and Digest authentication** for the same URI mapping of the RESTful service <br/>
+- REST **Discoverability** and **HATEOAS** <br/>
+- REST advanced **content type** negotiation <br/>
+- **Integration testing** of the REST service <br/>
 
 
 ## TECHNOLOGY STACK
 
 Implementation of a RESTfull web API, using:  <br/>
-- Spring 3.1 with Jackson, jaxb <br/>
+- Spring 3.1 with Jackson, JAXB <br/>
 - Hibernate 3.6 (to be moved to Hibernate 4.0 soon) <br/>
-- Testing: Junit, Mockito, Hamcrest, rest-assured <br/>
+- _Testing_: Junit, Mockito, Hamcrest, rest-assured <br/>
 
 
 
@@ -65,16 +65,8 @@ Implementation of a RESTfull web API, using:  <br/>
     {
        "name": "cPfCwV",
        "id": 2
-    }, ]
-
-
-
-
-## QA AND TESTING
-=================
-
-- in progress
-
+    }, 
+]
 
 
 ## BLOG DISCUSSIONS (backed by this project)
