@@ -18,8 +18,8 @@ Because it's a learning project, most of it's implementation is explained carefu
 - [**Basic and Digest authentication** for the same URI mapping of the RESTful service](http://www.baeldung.com/2011/11/20/basic-and-digest-authentication-for-a-restful-service-with-spring-security-3-1/) <br/>
 
 ### Persistence Layer <br/>
-- [**The Persistence Layer with Spring 3.1 and Hibernate** ](http://www.baeldung.com/2011/12/02/the-persistence-layer-with-spring-3-1-and-hibernate/) <br/>
-- [**The Persistence Layer with Spring 3.1 and JPA** ](http://www.baeldung.com/2011/12/13/the-persistence-layer-with-spring-3-1-and-jpa/) <br/>
+- [The Persistence Layer with Spring 3.1 and **Hibernate** ](http://www.baeldung.com/2011/12/02/the-persistence-layer-with-spring-3-1-and-hibernate/) <br/>
+- [The Persistence Layer with Spring 3.1 and **JPA** ](http://www.baeldung.com/2011/12/13/the-persistence-layer-with-spring-3-1-and-jpa/) <br/>
 - [**Simplifying the Data Access Layer with Spring and Java Generics** ](http://www.baeldung.com/2011/12/08/simplifying-the-data-access-layer-with-spring-and-java-generics/) <br/>
 
 ### Testing <br/>
