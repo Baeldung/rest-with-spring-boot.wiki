@@ -1,36 +1,33 @@
-
 # Overview
 
-This is a **learning project**; it's purpose be used as a starting point for a **RESTful web service** implemented with **Spring 3.1** and Java configuration and to provide solution to common issues in the context of REST <br/>
+This is a **learning project**; it's purpose be used as a starting point for a **RESTful web service** implemented with **Spring 3.1** and Java configuration and to provide solutions to the common requirements necessary to properly implement REST <br/>
 
 # Technology Stack
 The project uses the following technologies: <br/>
 - **web/REST**: Spring 3.1 <br/>
 - **marshalling**: Jackson (for JSON) and XStream (for XML) <br/>
-- **persistence**: JPA and Hibernate <br/>
+- **persistence**: JPA, Spring Data JPA and Hibernate <br/>
 - **testing**: Junit, Hamcrest, Mockito, rest-assured <br/>
 
-The **purpose of this project** is to serve as a base for the development of vertical and isolated RESTful web services build on a common architecture and following common patterns. 
 
-## THE MODEL (technical notes)
-- all entities will extend the IEntity; there purpose of this interface is twofold - type safety and being able to write more generic operations and business logic without working with concrete types
-
-## THE PERSISTENCE LAYER (technical notes)
+# THE PERSISTENCE LAYER (technical notes)
 ### The DAO layer
-- Spring Data generates all DAO implementations; only the interfaces need to be defined; for more information on this see the Spring Data reference documentation
-- the DAO layer is **aware** of the persistence engine it uses; this information MUST be encoded in the name; for **example**: _IPrincipalNeo4JDAO_ for Neo4J and _IPrincipalJpaDAO_ for JPA
-- the Neo4J DAO artifacts MUST extend _GraphRepository_ (with the proper parametrization)
+- to create a new DAO, only the interface needs to be created; **Spring Data JPA** will generates the DAO implementation automatically
+- the DAO interface MUST extend the Spring Data managed interface: _JpaRepository_ (with the correct parametrization)
+- the DAO layer is **aware** of the persistence engine it uses; this information MUST be encoded in the name; for **example**: _IPrincipalJpaDAO_ for JPA instead of just _IPrincipalDAO_
 
 
 ### The Service layer
-- the Service layer is **not aware** of the persistence engine it uses (indirectly); if the persistence engine will change, the DAO artifacts will change, and the service will not
 - all Service interfaces MUST extend the _IService_ interface (with the proper parametrization)
 - all Service implementations MUST extend the _AbstractService_ abstract class (with the proper parametrization)
 - extending _AbstractService_ and _IService_ enables a base of consistent and common functionality across services
 - the Service artifacts MUST be annotated with the _@Service_ annotation
 
+- the Service layer is **not aware** of the persistence engine it uses (indirectly); if the persistence engine will change, the DAO artifacts will change, and the service will not
 
-## THE WEB LAYER (technical notes)
+
+
+# THE WEB LAYER (technical notes)
 ### The Controller layer
 - the Controller layer MUST only use the Service layer directly (never the DAO layer)
 - the Controller layer SHOULD not implement any interface
@@ -39,13 +36,10 @@ The **purpose of this project** is to serve as a base for the development of ver
 
 
 ## Transaction Management and Configuration (technical notes)
-- the Service layer is the transaction owner and is annotated with _@Transactional_; the default transaction semantics are: propagation REQUIRED, default isolation, rollback on runtime exceptions
-- NOTE that the transactional semantics MAY be subject to change
+- the Service layer is the transaction owner (and is annotated with _@Transactional_)
+- the default transaction semantics are: propagation REQUIRED, default isolation, rollback on runtime exceptions
+- **NOTE**: the transactional semantics MAY be subject to change
 
-
-
-## Eclipse setup <br/>
-- needed plugins: _m2e_, _Project configuration for Eclipse WTP_ <br/>
 
 
 ## USAGE (technical notes)
