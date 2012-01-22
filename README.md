@@ -42,12 +42,12 @@ The project uses the following technologies: <br/>
 
 
 
-## USAGE (technical notes)
+# Eclipse
+### Eclipse - Setup and Configuration <br/>
+- needed plugins: _m2e_ (not the old m2eclipse), _Maven Integration for WTP_ <br/>
 
-### Eclipse setup <br/>
-- needed plugins: _m2e_, _Project configuration for Eclipse WTP_ <br/>
+### Eclipse - Define a new (Tomcat 7) server: <br/>
 
-### Eclipse usage <br/>
 - in Preferences - Server - Runtime Environments - add a new environment based on a Tomcat 7 server <br/>
 
 - in the Servers view - create a new server from the Tomcat 7 environment <br/>
@@ -62,7 +62,7 @@ The project uses the following technologies: <br/>
 
 
 
-
+# A Learning Project
 Because it's a learning project, most of it's implementation is explained carefully and in great detail, in a series of posts:
 ### Spring and Maven basics <br/>
 - [Java based Spring Configuration](http://www.baeldung.com/2011/10/20/bootstraping-a-web-application-with-spring-3-1-and-java-based-configuration-part-1/) <br/>
@@ -87,19 +87,3 @@ Because it's a learning project, most of it's implementation is explained carefu
 ### Testing <br/>
 - [**Integration testing** of the REST service](http://www.baeldung.com/2011/10/13/integration-testing-a-rest-api/) <br/>
 - [Comprehensive unit testing of the web tier, focusing on relevant behaviors to avoid brittleness](http://www.baeldung.com/2011/10/02/testing-the-service-layer/) <br/>
-
-
-## TECHNOLOGY STACK
-
-- Spring 3.1 with Jackson, JAXB <br/>
-- Hibernate 3.6 (to be moved to Hibernate 4.0 soon) <br/>
-- Junit, Mockito, Hamcrest, rest-assured <br/>
-
-
-
-## FURTHER DEVELOPMENT
-======================
-
-* improvements in validation and HTTP response codes
-* improving the marshaling of the server stack trace
-* expand on the design document, covering: details of the transaction strategy
