@@ -1,5 +1,4 @@
-
-# Eclipse
+# Eclipse: Setup and Configuration
 ### Eclipse - Setup and Configuration <br/>
 - needed plugins: _m2e_ (not the old m2eclipse), _Maven Integration for WTP_ <br/>
 
