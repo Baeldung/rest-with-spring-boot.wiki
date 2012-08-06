@@ -29,5 +29,5 @@
 -- In the *Timeouts* section -  set the _Start_ timeout to 90 sec <br/>
 -- Open launch configuration: <br/>
 --- in the Arguments tab - add to the VM Arguments: `-Xmx512m -XX:MaxPermSize=256m` <br/>
---- (NEW - TOMCAT) in the Arguments tab - add to the VM Arguments: -Dorg.apache.coyote.USE_CUSTOM_STATUS_MSG_IN_HEADER=true 
+--- (NEW - TOMCAT) in the Arguments tab - add to the VM Arguments: `-Dorg.apache.coyote.USE_CUSTOM_STATUS_MSG_IN_HEADER=true`
 
