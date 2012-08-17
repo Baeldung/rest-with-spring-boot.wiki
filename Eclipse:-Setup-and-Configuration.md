@@ -11,7 +11,10 @@
 
 ## Eclipse Configuration <br/>
 ### set up Eclipse formatter
-- _Preferences - Java - Code Style - Formatter - Import_ (the formatter is located in the trunk/webservice/eclipse directory)
+- the code formatter is located here: 
+https://github.com/eugenp/REST/tree/master/eclipse
+
+- _Preferences - Java - Code Style - Formatter - Import_
 
 
 ## Eclipse - Other TODOs
