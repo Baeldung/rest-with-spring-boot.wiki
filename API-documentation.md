@@ -1,6 +1,5 @@
-# Resources
 
-## User
+# User
 <table>
     <tr>
         <td><h3>Resource</h3></td>
@@ -47,7 +46,7 @@
     </tr>
 </table>
 
-## Role
+# Role
 <table>
     <tr>
         <td><h3>Resource</h3></td>
@@ -95,7 +94,7 @@
 </table>
 
 
-## Privilege
+# Privilege
 <table>
     <tr>
         <td><h3>Resource</h3></td>
@@ -143,5 +142,7 @@
 </table>
 
 
-Additional Notes
+# Additional Notes
+
 (?page={pageNo}&size={sizePerPage})&(sortBy={fieldName}&sortOrder={sortOrder})
+
