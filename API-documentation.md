@@ -8,27 +8,28 @@
         <td><h3>Secured</h3></td>
     </tr>
     <tr>
-        <td><b>GET</b> <i>/users (+pagination, sorting)</i></td>
+        <td><b>GET</b> <i>/users <br/> 
+        (+ optional pagination, sorting)</i></td>
         <td>Retrieve all <i>Users</i></b></td>
-        <td>200</td>
+        <td>200, 400</td>
         <td>No</td>
     </tr>
     <tr>
         <td><b>POST</b> <i>users</i></td>
         <td>Create a new <i>User</i></td>
-        <td>201</td>
+        <td>201, 409</td>
         <td>Yes</td>
     </tr>
     <tr>
         <td><b>PUT</b> <i>/users</i></td>
         <td>Update the <i>User</i></td>
-        <td>200</td>
+        <td>200, 409</td>
         <td>Yes</td>
     </tr>
     <tr>
         <td><b>GET</b> <i>/users/{id}</i></td>
         <td>Retrieve the <i>User</i> by id</td>
-        <td>200</td>
+        <td>200, 409</td>
         <td>Yes</td>
     </tr>
 </table>
