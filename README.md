@@ -11,6 +11,10 @@ It also provides a reference implementation in the following connected areas:
 - full integration testing suites at every layer: unit tests, integration tests for the DAO and Service layers, integration tests against the REST service <br/>
 
 
+# API Documentation
+[REST API Documentation](https://github.com/eugenp/REST/wiki/API-documentation "REST Security - API docs")
+
+
 # Continuous Integration
 ![Built on Cloudbees](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png "Built on Cloudbees")
 
