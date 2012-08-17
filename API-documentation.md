@@ -1,5 +1,6 @@
 # Resources
 
+## User
 <table>
     <tr>
         <td><h3>Resource</h3></td>
@@ -45,6 +46,54 @@
         <td>Yes</td>
     </tr>
 </table>
+
+## Role
+<table>
+    <tr>
+        <td><h3>Resource</h3></td>
+        <td><h3>Description</h3></td>
+        <td><h3>Response</h3></td>
+        <td><h3>Body</h3></td>
+        <td><h3>Secured</h3></td>
+    </tr>
+    <tr>
+        <td><b>GET</b> <i>/roles <br/> 
+        (+ optional pagination, sorting)</i></td>
+        <td>Retrieve all <i>Roles</i></b></td>
+        <td>200, 400</td>
+        <td>None</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td><b>POST</b> <i>roles</i></td>
+        <td>Create a new <i>Role</i></td>
+        <td>201, 409, 415</td>
+        <td><i>Role</i> resource (no id)</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td><b>PUT</b> <i>/role</i></td>
+        <td>Update the <i>Role</i></td>
+        <td>200, 404, 409, 415</td>
+        <td><i>Role</i> resource (with id)</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td><b>GET</b> <i>/roles/{id}</i></td>
+        <td>Retrieve the <i>Role</i> by id</td>
+        <td>200, 404, 409</td>
+        <td>None</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td><b>DELETE</b> <i>/roles/{id}</i></td>
+        <td>Delete the <i>Role</i> by id</td>
+        <td>204, 404, 409</td>
+        <td>None</td>
+        <td>Yes</td>
+    </tr>
+</table>
+
 
 Additional Notes
 (?page={pageNo}&size={sizePerPage})&(sortBy={fieldName}&sortOrder={sortOrder})
