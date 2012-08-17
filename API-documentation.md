@@ -1,10 +1,9 @@
-
 # Resources
 
 <table>
     <tr>
-        <td>Resource</td>
-        <td>Description</td>
+        <td><h3>Resource</h3></td>
+        <td><h3>Description</h3></td>
     </tr>
     <tr>
         <td>GET <b>/users</b></td>
