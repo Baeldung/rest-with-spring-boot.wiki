@@ -1,4 +1,3 @@
-
 # User
 <table>
     <tr>
@@ -17,6 +16,13 @@
         <td>No</td>
     </tr>
     <tr>
+        <td><b>GET</b> <i>/users/{id}</i></td>
+        <td>Retrieve the <i>User</i> by id</td>
+        <td>200, 404, 409</td>
+        <td>None</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
         <td><b>POST</b> <i>users</i></td>
         <td>Create a new <i>User</i></td>
         <td>201, 409, 415</td>
@@ -31,18 +37,19 @@
         <td>Yes</td>
     </tr>
     <tr>
-        <td><b>GET</b> <i>/users/{id}</i></td>
-        <td>Retrieve the <i>User</i> by id</td>
-        <td>200, 404, 409</td>
-        <td>None</td>
-        <td>Yes</td>
-    </tr>
-    <tr>
         <td><b>DELETE</b> <i>/users/{id}</i></td>
         <td>Delete the <i>User</i> by id</td>
         <td>204, 404, 409</td>
         <td>None</td>
         <td>Yes</td>
+    </tr>
+    <tr>
+        <td><b>GET</b> <i>/users?q={query} <br/> 
+        (+ optional pagination, sorting)</i></td>
+        <td>Search on <i>Users</i></b></td>
+        <td>200, 400</td>
+        <td>None</td>
+        <td>No</td>
     </tr>
 </table>
 
@@ -64,6 +71,13 @@
         <td>No</td>
     </tr>
     <tr>
+        <td><b>GET</b> <i>/roles/{id}</i></td>
+        <td>Retrieve the <i>Role</i> by id</td>
+        <td>200, 404, 409</td>
+        <td>None</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
         <td><b>POST</b> <i>roles</i></td>
         <td>Create a new <i>Role</i></td>
         <td>201, 409, 415</td>
@@ -78,18 +92,19 @@
         <td>Yes</td>
     </tr>
     <tr>
-        <td><b>GET</b> <i>/roles/{id}</i></td>
-        <td>Retrieve the <i>Role</i> by id</td>
-        <td>200, 404, 409</td>
-        <td>None</td>
-        <td>Yes</td>
-    </tr>
-    <tr>
         <td><b>DELETE</b> <i>/roles/{id}</i></td>
         <td>Delete the <i>Role</i> by id</td>
         <td>204, 404, 409</td>
         <td>None</td>
         <td>Yes</td>
+    </tr>
+    <tr>
+        <td><b>GET</b> <i>/users?q={query} <br/> 
+        (+ optional pagination, sorting)</i></td>
+        <td>Search on <i>Roles</i></b></td>
+        <td>200, 400</td>
+        <td>None</td>
+        <td>No</td>
     </tr>
 </table>
 
@@ -112,6 +127,13 @@
         <td>No</td>
     </tr>
     <tr>
+        <td><b>GET</b> <i>/privileges/{id}</i></td>
+        <td>Retrieve the <i>Privilege</i> by id</td>
+        <td>200, 404, 409</td>
+        <td>None</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
         <td><b>POST</b> <i>privileges</i></td>
         <td>Create a new <i>Privilege</i></td>
         <td>201, 409, 415</td>
@@ -126,18 +148,19 @@
         <td>Yes</td>
     </tr>
     <tr>
-        <td><b>GET</b> <i>/privileges/{id}</i></td>
-        <td>Retrieve the <i>Privilege</i> by id</td>
-        <td>200, 404, 409</td>
-        <td>None</td>
-        <td>Yes</td>
-    </tr>
-    <tr>
         <td><b>DELETE</b> <i>/privileges/{id}</i></td>
         <td>Delete the <i>Privilege</i> by id</td>
         <td>204, 404, 409</td>
         <td>None</td>
         <td>Yes</td>
+    </tr>
+    <tr>
+        <td><b>GET</b> <i>/users?q={query} <br/> 
+        (+ optional pagination, sorting)</i></td>
+        <td>Search on <i>Privileges</i></b></td>
+        <td>200, 400</td>
+        <td>None</td>
+        <td>No</td>
     </tr>
 </table>
 
