@@ -5,26 +5,33 @@
         <td><h3>Resource</h3></td>
         <td><h3>Description</h3></td>
         <td><h3>Response</h3></td>
+        <td><h3>Secured</h3></td>
     </tr>
     <tr>
-        <td><b>GET</b> <i>/users</i></td>
+        <td><b>GET</b> <i>/users (+pagination, sorting)</i></td>
         <td>Retrieve all <i>Users</i></b></td>
         <td>200</td>
+        <td>No</td>
     </tr>
     <tr>
         <td><b>POST</b> <i>users</i></td>
         <td>Create a new <i>User</i></td>
         <td>201</td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><b>PUT</b> <i>/users</i></td>
         <td>Update the <i>User</i></td>
         <td>200</td>
+        <td>Yes</td>
     </tr>
     <tr>
         <td><b>GET</b> <i>/users/{id}</i></td>
         <td>Retrieve the <i>User</i> by id</td>
         <td>200</td>
+        <td>Yes</td>
     </tr>
 </table>
 
+Additional Notes
+(?page={pageNo}&size={sizePerPage})&(sortBy={fieldName}&sortOrder={sortOrder})
