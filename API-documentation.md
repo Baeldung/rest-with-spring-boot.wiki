@@ -37,6 +37,13 @@
         <td>None</td>
         <td>Yes</td>
     </tr>
+    <tr>
+        <td><b>DELETE</b> <i>/users/{id}</i></td>
+        <td>Delete the <i>User</i> by id</td>
+        <td>204, 404, 409</td>
+        <td>None</td>
+        <td>Yes</td>
+    </tr>
 </table>
 
 Additional Notes
