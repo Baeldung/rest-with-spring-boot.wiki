@@ -19,21 +19,21 @@
     <tr>
         <td><b>POST</b> <i>users</i></td>
         <td>Create a new <i>User</i></td>
-        <td>201, 409</td>
+        <td>201, 409, 415</td>
         <td><i>User</i> resource (no id)</td>
         <td>Yes</td>
     </tr>
     <tr>
         <td><b>PUT</b> <i>/users</i></td>
         <td>Update the <i>User</i></td>
-        <td>200, 409</td>
+        <td>200, 404, 409, 415</td>
         <td><i>User</i> resource (with id)</td>
         <td>Yes</td>
     </tr>
     <tr>
         <td><b>GET</b> <i>/users/{id}</i></td>
         <td>Retrieve the <i>User</i> by id</td>
-        <td>200, 409</td>
+        <td>200, 404, 409</td>
         <td>None</td>
         <td>Yes</td>
     </tr>
