@@ -95,5 +95,53 @@
 </table>
 
 
+## Privilege
+<table>
+    <tr>
+        <td><h3>Resource</h3></td>
+        <td><h3>Description</h3></td>
+        <td><h3>Response</h3></td>
+        <td><h3>Body</h3></td>
+        <td><h3>Secured</h3></td>
+    </tr>
+    <tr>
+        <td><b>GET</b> <i>/privileges <br/> 
+        (+ optional pagination, sorting)</i></td>
+        <td>Retrieve all <i>Privilege</i></b></td>
+        <td>200, 400</td>
+        <td>None</td>
+        <td>No</td>
+    </tr>
+    <tr>
+        <td><b>POST</b> <i>privileges</i></td>
+        <td>Create a new <i>Privilege</i></td>
+        <td>201, 409, 415</td>
+        <td><i>Privilege</i> resource (no id)</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td><b>PUT</b> <i>/privileges</i></td>
+        <td>Update the <i>Privileges</i></td>
+        <td>200, 404, 409, 415</td>
+        <td><i>Privilege</i> resource (with id)</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td><b>GET</b> <i>/privileges/{id}</i></td>
+        <td>Retrieve the <i>Privilege</i> by id</td>
+        <td>200, 404, 409</td>
+        <td>None</td>
+        <td>Yes</td>
+    </tr>
+    <tr>
+        <td><b>DELETE</b> <i>/privileges/{id}</i></td>
+        <td>Delete the <i>Privilege</i> by id</td>
+        <td>204, 404, 409</td>
+        <td>None</td>
+        <td>Yes</td>
+    </tr>
+</table>
+
+
 Additional Notes
 (?page={pageNo}&size={sizePerPage})&(sortBy={fieldName}&sortOrder={sortOrder})
