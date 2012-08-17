@@ -25,8 +25,8 @@ It also provides a reference implementation in the following connected areas:
 The project uses the following technologies: <br/>
 - **web/REST**: Spring 3.1.2 <br/>
 - **marshalling**: Jackson (for JSON) and XStream (for XML) <br/>
-- **persistence**: JPA, Spring Data JPA and Hibernate <br/>
-- **testing**: Junit, Hamcrest, Mockito, rest-assured <br/>
+- **persistence**: [Spring Data JPA](http://www.springsource.org/spring-data/jpa), and [Hibernate](http://www.hibernate.org/) <br/>
+- **testing**: [junit](http://www.junit.org/), [hamcrest](http://code.google.com/p/hamcrest/), [mockito](http://code.google.com/p/mockito/), [rest-assured](http://code.google.com/p/rest-assured/) <br/>
 
 
 # THE PERSISTENCE LAYER (technical notes)
