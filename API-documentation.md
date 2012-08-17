@@ -7,15 +7,15 @@
     </tr>
     <tr>
         <td><b>GET</b> <i>/users</i></td>
-        <td>Retrieve all Users</b></td>
+        <td>Retrieve all <i>Users</i></b></td>
     </tr>
     <tr>
         <td><b>GET</b> <i>roles</i></td>
-        <td>Retrieve all Roles</td>
+        <td>Retrieve all <i>Roles</i></td>
     </tr>
     <tr>
         <td><b>GET</b> <i>/roles</i></td>
-        <td>Retrieve all Privileges</td>
+        <td>Retrieve all <i>Privileges</i></td>
     </tr>
 </table>
 
