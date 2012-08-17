@@ -23,7 +23,7 @@ It also provides a reference implementation in the following connected areas:
 
 # Technology Stack
 The project uses the following technologies: <br/>
-- **web/REST**: Spring 3.1.2 <br/>
+- **web/REST**: [Spring](http://www.springsource.org/) 3.1.2 <br/>
 - **marshalling**: [Jackson](https://github.com/FasterXML/jackson-databind) (for JSON) and [XStream](http://xstream.codehaus.org/) (for XML) <br/>
 - **persistence**: [Spring Data JPA](http://www.springsource.org/spring-data/jpa) and [Hibernate](http://www.hibernate.org/) <br/>
 - **persistence providers**: h2, MySQL
