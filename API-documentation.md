@@ -165,7 +165,13 @@
 </table>
 
 
-# Additional Notes
+# Pagination
+- semantics: 
+`page={pageNo}&size={sizePerPage}`
+- example: 
+/user?page={pageNo}&size={sizePerPage}`
 
-(?page={pageNo}&size={sizePerPage})&(sortBy={fieldName}&sortOrder={sortOrder})
+# Sorting/Ordering
+- semantics: 
+`sortBy={fieldName}&sortOrder={sortOrder}`
 
