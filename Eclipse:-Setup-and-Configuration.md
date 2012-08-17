@@ -1,19 +1,16 @@
 # Eclipse: Setup and Configuration
+- note: Eclipse 3.x (EE) is recommended for development (Eclipse STS can also be used) <br/>
 
-- Eclipse 3.7.1 EE is recommended for development (Eclipse STS 3.8.1 may also be used) <br/>
+## Eclipse Plugins
+### the `m2e` plugin: 
+- list of install URIs: http://eclipse.org/m2e/download/
+### the `m2e-wtp` plugin (`m2e` plugin required for this)
+- list of install URIs: http://www.eclipse.org/m2e-wtp/download/
 
 
-## Eclipse configuration <br/>
+## Eclipse Configuration <br/>
 ### set up Eclipse formatter
 - _Preferences - Java - Code Style - Formatter - Import_ (the formatter is located in the trunk/webservice/eclipse directory)
-
-
-## Eclipse - Plugins <br/>
-
-- **required** plugins: _m2e_ (not the old m2eclipse), _Maven Integration for WTP_ <br/>
-- note: Eclipse STS has m2e already installed
-
-- **optional**: **egit**/**jgit** (Info: http://www.eclipse.org/egit/download/) <br/>
 
 
 ## Eclipse - Other TODOs
