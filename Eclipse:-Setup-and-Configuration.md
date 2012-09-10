@@ -35,3 +35,5 @@ https://github.com/eugenp/REST/tree/master/eclipse
 -XX:MaxPermSize=256m
 -Dorg.apache.coyote.USE_CUSTOM_STATUS_MSG_IN_HEADER=true
 ```
+
+- in the `Environment` tab, add: `envTarget=dev`
