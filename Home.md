@@ -1,10 +1,13 @@
-Welcome to the REST Security wiki!
+[[Overview of the Project]]
 
-[**Overview of the project**](https://github.com/eugenp/REST/wiki/README "REST Security - Overview")
+## Development Environment Setup
+* [[Eclipse: Setup and Configuration]]
 
-[**Eclipse: Setup and Configuration**](https://github.com/eugenp/REST/wiki/Eclipse:-Setup-and-Configuration "Eclipse: Setup and Configuration")
+## REST focused docs
+* [[REST API documentation]]
 
-[**REST API Documentation**](https://github.com/eugenp/REST/wiki/API-documentation "REST Security - API docs")
+## VM Setup and Deployment
+* [[Deployment on EC2]]
 
 
 ![Built on Cloudbees](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png "Built on Cloudbees")
