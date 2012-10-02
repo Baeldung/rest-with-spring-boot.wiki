@@ -16,9 +16,9 @@ It also provides a reference implementation in the following connected areas:
 
 
 # Continuous Integration
-![Built on Cloudbees](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png "Built on Cloudbees")
-
-- **CI server**: https://rest-security.ci.cloudbees.com/
+- Built on Cloudbees: <a href="https://rest-security.ci.cloudbees.com">REST Security Jenkins CI</a> 
+<br/><br/>
+<a href="https://rest-security.ci.cloudbees.com"><img src="http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png"/></a>
 
 
 # Technology Stack
