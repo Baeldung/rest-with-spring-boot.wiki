@@ -14,4 +14,4 @@ This is a set of conventions followed by the REST Security Service.
 ### Additional Notes
 - all **read operations** require the `Accept` header to be set on the request; available options are: `application/xml` and `application/json`
 - all **write operations** require the `Content-Type` header to be set on the request; available options are: `application/xml` and `application/json`
-- all **write operations** are secured - the requests need to contain correct `Basic Authentication` headers in order to be correctly executed
+- all **write operations** are secured - the requests need to contain correct `Basic Authentication` headers in order to be correctly executed; note that the **read operations** will also require authentication at some point
