@@ -9,6 +9,8 @@
 ## VM Setup and Deployment
 * [[Deployment on EC2]]
 
-
-![Built on Cloudbees](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png "Built on Cloudbees")
+## Continuous Integration - Jenkins CI
+- Built on Cloudbees: <a href="https://rest-security.ci.cloudbees.com">REST Security Jenkins CI</a> 
+<br/><br/>
+<a href="https://rest-security.ci.cloudbees.com"><img src="http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png"/></a>
 
