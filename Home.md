@@ -1,6 +1,6 @@
 [[Overview of the Project]]
 
-## REST focused docs
+## REST API centric documentation
 * [[REST API Guidelines]]
 * [[REST API documentation]]
 * [[REST API Security]]
