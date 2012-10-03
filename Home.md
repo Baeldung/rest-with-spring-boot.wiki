@@ -6,6 +6,8 @@
 ## REST focused docs
 * [[REST Guidelines]]
 * [[REST API documentation]]
+* [[REST API Security]]
+* [[REST API Query Language]]
 
 ## VM Setup and Deployment
 * [[Deployment on EC2]]
