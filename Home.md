@@ -4,7 +4,7 @@
 * [[Eclipse: Setup and Configuration]]
 
 ## REST focused docs
-* [[REST Guidelines]]
+* [[REST API Guidelines]]
 * [[REST API documentation]]
 * [[REST API Security]]
 * [[REST API Query Language]]
