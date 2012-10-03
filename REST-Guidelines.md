@@ -1,15 +1,16 @@
-# URIs
-This is a set of conventions followed by the REST Security Service.  
+This is a set of Conventions and Guidelines followed by the REST Security Service.  
 
-## Given a sample `foo` resource: 
-- **retrieve by id**: `GET http://host:port/context/api/foos/id` <br/>
-- **search**: `GET http://host:port/context/api/foos?q=query` <br/>
-- **create**: `POST http://host:port/context/api/foos` <br/>
+# URIs and operations
+
+### Given a sample `foo` resource: 
+- **retrieve by id**: `GET api/foos/id` <br/>
+- **search**: `GET api/foos?q=query` <br/>
+- **create**: `POST api/foos` <br/>
 -- request body contains the resource representation
-- **update** `PUT http://host:port/context/api/foos` <br/>
+- **update** `PUT api/foos` <br/>
 -- request contains the resource representation (with id)
 -- operation replaces the value of entire resource
-- **delete**: `DELETE http://host:port/context/api/foos/id` <br/>
+- **delete**: `DELETE api/foos/id` <br/>
 
 ### Example: 
 - retrieving User with id = 1: 
@@ -22,8 +23,13 @@ This is a set of conventions followed by the REST Security Service.
 -- `users` is the plural **name** of the resource <br/>
 -- `1` is **the id** by which we are retrieving the resource <br/>
 
-## Notes
+## General Notes on URIs and Operations
 - note that the **plural** is used for the base of the URI (`foos` for resource `foo`)
-- all **read operations** require the `Accept` header to be set on the request; available options are: `application/xml` and `application/json`
-- all **write operations** require the `Content-Type` header to be set on the request; available options are: `application/xml` and `application/json`
+- all characters in the URI are **lower case**
+
+- all **read operations** REQUIRE the `Accept` header to be set on the request; available options are: `application/xml` and `application/json`
+- all **write operations** REQUIRE the `Content-Type` header to be set on the request; available options are: `application/xml` and `application/json`
+
+
+# Security
 - all **write operations** are secured - the requests need to contain correct `Basic Authentication` headers in order to be correctly executed; note that the **read operations** will also require authentication at some point
