@@ -4,7 +4,7 @@
 * [[Eclipse: Setup and Configuration]]
 
 ## REST focused docs
-* [[REST Notes]]
+* [[REST Guidelines]]
 * [[REST API documentation]]
 
 ## VM Setup and Deployment
