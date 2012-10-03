@@ -31,5 +31,5 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 - all **write operations** REQUIRE the `Content-Type` header to be set on the request; available options are: `application/xml` and `application/json`
 
 
-# Security
+# [[REST API Security]]
 - all **write operations** are secured - the requests need to contain correct `Basic Authentication` headers in order to be correctly executed; note that the **read operations** will also require authentication at some point
