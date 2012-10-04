@@ -5,6 +5,7 @@
 ## practical **`curl` examples** 
 ### equality
 `curl -G http://localhost:8080/rest-sec/api/privileges?q=id=1` <br/>
+
 `curl -G http://localhost:8080/rest-sec/api/privileges?q=name=role_user_write` <br/>
 or using `curl` `data` option: <br/>
 `curl -G -d q=name=role_user_write http://localhost:8080/rest-sec/api/privileges`
