@@ -46,7 +46,7 @@
     <tr>
         <td><b>GET</b> <i>/users?q={query} <br/> 
         (+ optional pagination, sorting)</i></td>
-        <td><a href="https://github.com/eugenp/REST/wiki/REST-API-Query-Language">Search</a> on <i>Users</i></b></td>
+        <td><a href="https://github.com/eugenp/REST/wiki/REST-API-Query-Language">Search/Filter</a> on <i>Users</i></b></td>
         <td>200, 400</td>
         <td>None</td>
         <td>No</td>
@@ -101,7 +101,7 @@
     <tr>
         <td><b>GET</b> <i>/users?q={query} <br/> 
         (+ optional pagination, sorting)</i></td>
-        <td><a href="https://github.com/eugenp/REST/wiki/REST-API-Query-Language">Search</a> on <i>Roles</i></b></td>
+        <td><a href="https://github.com/eugenp/REST/wiki/REST-API-Query-Language">Search/Filter</a> on <i>Roles</i></b></td>
         <td>200, 400</td>
         <td>None</td>
         <td>No</td>
@@ -157,7 +157,7 @@
     <tr>
         <td><b>GET</b> <i>/users?q={query} <br/> 
         (+ optional pagination, sorting)</i></td>
-        <td><a href="https://github.com/eugenp/REST/wiki/REST-API-Query-Language">Search</a> on <i>Privileges</i></b></td>
+        <td><a href="https://github.com/eugenp/REST/wiki/REST-API-Query-Language">Search/Filter</a> on <i>Privileges</i></b></td>
         <td>200, 400</td>
         <td>None</td>
         <td>No</td>
