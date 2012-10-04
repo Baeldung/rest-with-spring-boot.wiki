@@ -1,6 +1,7 @@
 
-* Practical <code>curl</code> examples
-* Format and Conventions for the <code>query</code> string
+## Table of Contents
+* [Practical <code>curl</code> examples](#practical_curl_ex)
+* [Format and Conventions for the <code>query</code> string](#query_format)
 * [Notes](#notes)
 
 <h2 id="practical_curl_ex">Practical <code>curl</code> examples</h2>
