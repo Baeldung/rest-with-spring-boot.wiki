@@ -21,6 +21,7 @@ or using `curl` `data` option: <br/>
 `curl -G http://localhost:8080/rest-sec/api/privileges?q=name=*_write`
 
 ### mixing operations
+- search with **pagination**: <br/>
 `curl -G -d q=name=*a* -d page=0 -d size=2 http://localhost:8080/rest-sec/api/privileges`
 
 
