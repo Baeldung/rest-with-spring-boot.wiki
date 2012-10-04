@@ -3,7 +3,6 @@
 ## REST API centric documentation
 * [[REST API Guidelines]]
 * [[REST API documentation]]
-* [[REST API Security]]
 * [[REST API Query Language]]
 
 ## Development Environment Setup
