@@ -1,6 +1,6 @@
 This is a set of Conventions and Guidelines followed by the REST Security Service.  
 
-# URIs and operations
+<h1 id="URIs_and_operations">URIs and operations</h1>
 
 ### Given a sample `foo` resource: 
 - **retrieve by id**: `GET api/foos/id` <br/>
