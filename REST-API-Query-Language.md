@@ -1,8 +1,9 @@
-# URI format
 
-- [the `data` option provided by `curl`](http://curl.haxx.se/docs/manpage.html#-d) has better *URI encoding* than simply creating the URI manually; this is required if using curl for some of the more complex query requests
+* Practical <code>curl</code> examples
+* Format and Conventions for the <code>query</code> string
+* [Notes](#notes)
 
-<h2 id="practical_curl_ex">practical <code>curl</code> examples</h2>
+<h2 id="practical_curl_ex">Practical <code>curl</code> examples</h2>
 
 ### equality
 `curl -G http://localhost:8080/rest-sec/api/privileges?q=id=1` <br/>
@@ -26,7 +27,8 @@ or using `curl` `data` option: <br/>
 `curl -G -d q=name=*a* -d page=0 -d size=2 http://localhost:8080/rest-sec/api/privileges`
 
 
-## Format and Conventions for `query` 
+<h2 id="query_format">Format and Conventions for the <code>query</code> string</h2>
+
 - given a sample `foo` resource: **generic search**: `GET api/foos?q={query}` <br/>
 
 ### equality
@@ -58,4 +60,6 @@ or using `curl` `data` option: <br/>
 - note: all the operations above can be compounded and mixed to form more complex queries against the API
 
 
-## Notes
+<h2 id="notes">Notes</h2>
+
+- [the `data` option provided by `curl`](http://curl.haxx.se/docs/manpage.html#-d) has better *URI encoding* than simply creating the URI manually; this is required if using curl for some of the more complex query requests
