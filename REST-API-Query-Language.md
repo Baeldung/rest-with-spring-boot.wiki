@@ -16,7 +16,7 @@
 `curl -X GET http://localhost:8080/rest-sec/api/privileges?q=name=*_write`
 
 ### mixing operations
-`curl -X GET http://localhost:8080/rest-sec/api/privileges?q~=name=*write*&id~=2`
+`curl -X GET http://localhost:8080/rest-sec/api/privileges?q=name=*write*,id~=2`
 
 
 ## Format and Conventions for `query` 
