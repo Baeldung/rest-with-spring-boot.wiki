@@ -1,22 +1,26 @@
 # URI format
 
+- **note**: the `data` option provided by *curl* has better URI encoding than simply forming the URI manually
+
 ## practical **`curl` examples** 
 ### equality
-`curl -X GET http://localhost:8080/rest-sec/api/privileges?q=id=1` <br/>
-`curl -X GET http://localhost:8080/rest-sec/api/privileges?q=name=role_user_write`
+`curl -G http://localhost:8080/rest-sec/api/privileges?q=id=1` <br/>
+`curl -G http://localhost:8080/rest-sec/api/privileges?q=name=role_user_write`
+or using `curl` `data` option: 
+`curl -G -d q=name=role_user_write http://localhost:8080/rest-sec/api/privileges`
 
 ### negation
-`curl -X GET http://localhost:8080/rest-sec/api/privileges?q=id~=1`
+`curl -G http://localhost:8080/rest-sec/api/privileges?q=id~=1`
 
 ### compounded operations
-`curl -X GET http://localhost:8080/rest-sec/api/privileges?q=id=1,name~=test`
+`curl -G http://localhost:8080/rest-sec/api/privileges?q=id=1,name~=test`
 
 ### starts with, ends with operations
-`curl -X GET http://localhost:8080/rest-sec/api/privileges?q=name=role_user_*` <br/>
-`curl -X GET http://localhost:8080/rest-sec/api/privileges?q=name=*_write`
+`curl -G http://localhost:8080/rest-sec/api/privileges?q=name=role_user_*` <br/>
+`curl -G http://localhost:8080/rest-sec/api/privileges?q=name=*_write`
 
 ### mixing operations
-`curl -X GET http://localhost:8080/rest-sec/api/privileges?q=name=*write*,id~=2`
+`curl -G -d q=name=*a* -d page=0 -d size=2 http://localhost:8080/rest-sec/api/privileges`
 
 
 ## Format and Conventions for `query` 
