@@ -2,7 +2,8 @@
 
 - [the `data` option provided by `curl`](http://curl.haxx.se/docs/manpage.html#-d) has better *URI encoding* than simply creating the URI manually; this is required if using curl for some of the more complex query requests
 
-## practical **`curl` examples** 
+<h2 id="practical_curl_ex">practical <code>curl</code> examples</h2>
+
 ### equality
 `curl -G http://localhost:8080/rest-sec/api/privileges?q=id=1` <br/>
 
