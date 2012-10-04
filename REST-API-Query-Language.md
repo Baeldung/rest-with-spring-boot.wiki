@@ -1,6 +1,6 @@
 # URI format
 
-- **note**: the `data` option provided by *curl* has better URI encoding than simply forming the URI manually
+- [the `data` option provided by `curl`](http://curl.haxx.se/docs/manpage.html#-d) has better *URI encoding* than simply creating the URI manually; this is required if using curl for some of the more complex query requests
 
 ## practical **`curl` examples** 
 ### equality
