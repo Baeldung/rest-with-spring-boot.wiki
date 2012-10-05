@@ -35,3 +35,13 @@ Content-Type: application/json;charset=UTF-8
 Content-Length: 51
 Date: Fri, 05 Oct 2012 10:10:22 GMT
 ```
+
+## delete the existing (updated) `Privilege` resource (by id)
+`curl --user admin:adminpass -i -X DELETE http://localhost:8080/rest-sec/api/privileges/108`
+```
+HTTP/1.1 204 No Content
+Server: Apache-Coyote/1.1
+ETag: "d41d8cd98f00b204e9800998ecf8427e"
+Last-Modified: Fri, 05 Oct 2012 10:32:02 GMT
+Date: Fri, 05 Oct 2012 10:32:02 GMT
+```
