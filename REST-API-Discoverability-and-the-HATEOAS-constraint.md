@@ -1,5 +1,5 @@
 
-## Create a new `Privilege` resource should allow the URI of the newly created Resource to be discoverable
+### Create a new `Privilege` resource should allow the URI of the newly created Resource to be discoverable
 
 `curl --user admin:adminpass -H "Content-Type: application/json" -i --data '{ "name":"newRoleName" }' http://localhost:8080/rest-sec/api/privileges`
 ```
