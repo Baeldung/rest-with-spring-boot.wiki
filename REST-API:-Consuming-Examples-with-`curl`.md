@@ -1,4 +1,3 @@
-
 ## create a new `Privilege` resource
 `curl --user admin:adminpass -H "Content-Type: application/json" -i --data '{ "name":"newRoleName" }' http://localhost:8080/rest-sec/api/privileges`
 ```
@@ -11,7 +10,7 @@ Content-Length: 0
 Date: Fri, 05 Oct 2012 10:03:21 GMT
 ```
 
-## update an existing `Privilege` resource
+## update the existing `Privilege` resource
 `curl --user admin:adminpass -H "Content-Type: application/json" -i -X PUT --data '{ "id":108, "name":"newRoleName2" }' http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 200 OK
@@ -22,7 +21,7 @@ Content-Length: 0
 Date: Fri, 05 Oct 2012 10:07:36 GMT
 ```
 
-## retrieve an existing `Privilege` resource (by id)
+## retrieve the existing (updated) `Privilege` resource (by id)
 `curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/108`
 ```
 {"id":108,"name":"newRoleName2","description":null}
