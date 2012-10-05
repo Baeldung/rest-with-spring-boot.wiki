@@ -1,13 +1,13 @@
 This is a set of Conventions and Guidelines followed by the REST Security Service.  
 
 ## Table of Contents
-* [Format of the URI for a sample <code>foo</code> resource](#uri_format_foo)
-* [Practical <code>curl</code> examples](#uri_format_foo)
-* [General Notes on URIs and Operations](#general_notes)
-* [Supported <strong>Representations</strong> of Resources](#representations)
+* [1. Format of the URI for a sample <code>foo</code> resource](#uri_format_foo)
+* [2. Practical <code>curl</code> examples](#uri_format_foo)
+* [3. General Notes on URIs and Operations](#general_notes)
+* [4. Supported <strong>Representations</strong> of Resources](#representations)
 
 
-<h2 id="uri_format_foo">Format of the URI for a sample <code>foo</code> resource</h2>
+<h2 id="uri_format_foo">1. Format of the URI for a sample <code>foo</code> resource</h2>
 - **retrieve by id**: `GET api/foos/id` <br/>
 - **search**: `GET api/foos?q=query` <br/>
 - **create**: `POST api/foos` <br/>
@@ -17,9 +17,8 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 -- operation replaces the value of entire resource
 - **delete**: `DELETE api/foos/id` <br/>
 
-
-<h2 id="uri_format_foo">Practical <code>curl</code> examples</h2>
-- retrieving User with `id = 1: 
+### Example - Retrieving a user by id - explained
+- retrieving User with `id = 1`: 
 `GET http://host:port/context/api/users/1`
 
 - structure of the above URI: <br/>
@@ -30,7 +29,10 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 -- `1` is **the id** by which we are retrieving the resource <br/>
 
 
-<h2 id="representations">Supported Representations of Resources</h2>
+<h2 id="uri_format_foo">2. Practical <code>curl</code> examples</h2>
+TODO
+
+<h2 id="representations">3. Supported Representations of Resources</h2>
 - supported representations: <br/>
 -- **JSON** - `application/json` <br/>
 -- **XML** - `application/xml` <br/>
@@ -39,7 +41,7 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 - all **write operations** REQUIRE the `Content-Type` header to be set on the request
 
 
-<h2 id="general_notes">General Notes on URIs and Operations</h2>
+<h2 id="general_notes">4. General Notes on URIs and Operations</h2>
 - note that the **plural** is used for the base of the URI (`foos` for resource `foo`)
 - all characters in the URI are **lower case**
 
