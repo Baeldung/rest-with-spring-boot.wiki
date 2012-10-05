@@ -3,6 +3,7 @@
 * [2. Update the existing <code>Privilege</code> resource](#update_op)
 * [3. Retrieve the existing (updated) <code>Privilege</code> resource (by id) ](#retrieve_op)
 * [4. Delete the existing <code>Privilege</code> resource (by id) ](#delete_op)
+* [5. Caching (Etags) - Retrieving the existing <code>Privilege</code> resource (by id) ](#etag_op)
 
 
 <h2 id="create_op">1. Create a new <code>Privilege</code> resource</h2>
@@ -51,4 +52,27 @@ Server: Apache-Coyote/1.1
 ETag: "d41d8cd98f00b204e9800998ecf8427e"
 Last-Modified: Fri, 05 Oct 2012 10:32:02 GMT
 Date: Fri, 05 Oct 2012 10:32:02 GMT
+```
+
+
+<h2 id="etag_op">Caching (Etags) - Retrieving the existing <code>Privilege</code> resource (by id)</h2>
+`curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/1`
+```
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
+ETag: "f88dd058fe004909615a64f01be66a7"
+Last-Modified: Fri, 05 Oct 2012 11:36:33 GMT
+Content-Type: application/json;charset=UTF-8
+Content-Length: 52
+Date: Fri, 05 Oct 2012 11:36:33 GMT
+```
+
+`curl -H "Accept: application/json" -H "If-None-Match: \"f88dd058fe004909615a64f01be66a7\"" -i http://localhost:8080/rest-sec/api/privileges/1`
+```
+HTTP/1.1 304 Not Modified
+Server: Apache-Coyote/1.1
+Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
+ETag: "f88dd058fe004909615a64f01be66a7"
+Date: Fri, 05 Oct 2012 11:37:55 GMT
 ```
