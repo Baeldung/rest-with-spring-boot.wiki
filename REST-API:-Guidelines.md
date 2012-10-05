@@ -5,6 +5,7 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 * [2. Supported <strong>Representations</strong> of Resources](#representations)
 * [3. Practical <code>curl</code> examples](#code_examples)
 * [4. General Notes on URIs and Operations](#general_notes)
+* [5. Additional REST Documentation](#additional_doc)
 
 
 <h2 id="uri_format_foo">1. Format of the URI for a sample <code>foo</code> resource</h2>
@@ -45,8 +46,9 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 
 <h2 id="general_notes">4. General Notes on URIs and Operations</h2>
 - note that the **plural** is used for the base of the URI (`foos` for resource `foo`)
-- all characters in the URI are **lower case**
+- all characters in the URI should be **lower case**
 
-
-## Other REST Documentation
+ 
+<h2 id="additional_doc">5. Additional REST Documentation</h2>
 - [[REST API Query Language]]
+- [[REST API: Consuming Examples with `curl`]]
