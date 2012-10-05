@@ -31,9 +31,9 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 
 
 <h2 id="representations">Supported Representations of Resources</h2>
-- supported representations: 
--- JSON - application/json
--- XML - application/xml
+- supported representations: <br/>
+-- **JSON** - `application/json` <br/>
+-- **XML** - `application/xml` <br/>
 
 - all **read operations** REQUIRE the `Accept` header to be set on the request; available options are: `application/xml` and `application/json`
 - all **write operations** REQUIRE the `Content-Type` header to be set on the request; available options are: `application/xml` and `application/json`
