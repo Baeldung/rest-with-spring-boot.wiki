@@ -35,9 +35,8 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 -- **JSON** - `application/json` <br/>
 -- **XML** - `application/xml` <br/>
 
-- all **read operations** REQUIRE the `Accept` header to be set on the request; available options are: `application/xml` and `application/json`
-- all **write operations** REQUIRE the `Content-Type` header to be set on the request; available options are: `application/xml` and `application/json`
-
+- all **read operations** REQUIRE the `Accept` header to be set on the request
+- all **write operations** REQUIRE the `Content-Type` header to be set on the request
 
 
 <h2 id="general_notes">General Notes on URIs and Operations</h2>
