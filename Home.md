@@ -1,8 +1,10 @@
 [[Overview of the Project]]
 
 ## REST API centric documentation
-* [[REST API Guidelines]]
-* [[REST API Query Language]]
+* [[REST API: Guidelines]]
+* [[REST API: Query Language]]
+* [[REST API: Consuming Examples with `curl`]]
+
 * [[REST API Documentation]]
 
 ## Development Environment Setup
