@@ -30,15 +30,17 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 
 
 <h2 id="uri_format_foo">2. Practical <code>curl</code> examples</h2>
-TODO
+### create a new Privilege resource
+
 
 <h2 id="representations">3. Supported Representations of Resources</h2>
 - supported representations: <br/>
 -- **JSON** - `application/json` <br/>
 -- **XML** - `application/xml` <br/>
 
-- all **read operations** REQUIRE the `Accept` header to be set on the request
-- all **write operations** REQUIRE the `Content-Type` header to be set on the request
+- the **default** representation will be `application/xml`
+- all **read operations** supports the `Accept` header to be set on the request
+- all **write operations** supports the `Content-Type` header to be set on the request
 
 
 <h2 id="general_notes">4. General Notes on URIs and Operations</h2>
