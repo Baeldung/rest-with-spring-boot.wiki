@@ -30,42 +30,7 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 
 
 <h2 id="uri_format_foo">2. Practical <code>curl</code> examples</h2>
-### create a new `Privilege` resource
-`curl --user admin:adminpass -H "Content-Type: application/json" -i --data '{ "name":"newRoleName" }' http://localhost:8080/rest-sec/api/privileges`
-```
-HTTP/1.1 201 Created
-Server: Apache-Coyote/1.1
-Location: http://localhost:8080/rest-sec/api/privileges/108
-ETag: "d41d8cd98f00b204e9800998ecf8427e"
-Last-Modified: Fri, 05 Oct 2012 10:03:21 GMT
-Content-Length: 0
-Date: Fri, 05 Oct 2012 10:03:21 GMT
-```
-### update an existing `Privilege` resource
-`curl --user admin:adminpass -H "Content-Type: application/json" -i -X PUT --data '{ "id":108, "name":"newRoleName2" }' http://localhost:8080/rest-sec/api/privileges`
-```
-HTTP/1.1 200 OK
-Server: Apache-Coyote/1.1
-ETag: "d41d8cd98f00b204e9800998ecf8427e"
-Last-Modified: Fri, 05 Oct 2012 10:07:36 GMT
-Content-Length: 0
-Date: Fri, 05 Oct 2012 10:07:36 GMT
-```
-
-### retrieve an existing `Privilege` resource (by id)
-`curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/108`
-```
-{"id":108,"name":"newRoleName2","description":null}
-
-HTTP/1.1 200 OK
-Server: Apache-Coyote/1.1
-Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
-ETag: "3829b42f5fe504ae385ed5f4ee5b1739"
-Last-Modified: Fri, 05 Oct 2012 10:10:22 GMT
-Content-Type: application/json;charset=UTF-8
-Content-Length: 51
-Date: Fri, 05 Oct 2012 10:10:22 GMT
-```
+[[REST API: Consuming Examples with `curl`]]
 
 
 <h2 id="representations">3. Supported Representations of Resources</h2>
