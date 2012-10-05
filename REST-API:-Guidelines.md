@@ -50,5 +50,5 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 
  
 <h2 id="additional_doc">5. Additional REST Documentation</h2>
-- [[REST API Query Language]]
+- [[REST API: Query Language]]
 - [[REST API: Consuming Examples with `curl`]]
