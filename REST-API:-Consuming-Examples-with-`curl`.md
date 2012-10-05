@@ -55,7 +55,9 @@ Date: Fri, 05 Oct 2012 10:32:02 GMT
 ```
 
 
-<h2 id="etag_op">Caching (Etags) - Retrieving the existing <code>Privilege</code> resource (by id)</h2>
+<h2 id="etag_op">Caching (Etags) - Retrieving an existing <code>Privilege</code> resource (by id)</h2>
+
+- first, retrieve the `Privilege` resource: 
 `curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/1`
 ```
 HTTP/1.1 200 OK
@@ -68,6 +70,7 @@ Content-Length: 52
 Date: Fri, 05 Oct 2012 11:36:33 GMT
 ```
 
+- next, use the etag value from the previous response to retrieve the `Privilege` resource again: 
 `curl -H "Accept: application/json" -H "If-None-Match: \"f88dd058fe004909615a64f01be66a7\"" -i http://localhost:8080/rest-sec/api/privileges/1`
 ```
 HTTP/1.1 304 Not Modified
