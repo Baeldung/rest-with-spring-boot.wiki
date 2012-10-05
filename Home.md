@@ -3,7 +3,7 @@
 ## REST API centric documentation
 * [[REST API Guidelines]]
 * [[REST API Query Language]]
-* [[REST API documentation]]
+* [[REST API Documentation]]
 
 ## Development Environment Setup
 * [[Eclipse: Setup and Configuration]]
