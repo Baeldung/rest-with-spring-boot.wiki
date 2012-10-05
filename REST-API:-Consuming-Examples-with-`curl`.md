@@ -36,7 +36,7 @@ Content-Length: 51
 Date: Fri, 05 Oct 2012 10:10:22 GMT
 ```
 
-## delete the existing (updated) `Privilege` resource (by id)
+## delete the existing `Privilege` resource (by id)
 `curl --user admin:adminpass -i -X DELETE http://localhost:8080/rest-sec/api/privileges/108`
 ```
 HTTP/1.1 204 No Content
