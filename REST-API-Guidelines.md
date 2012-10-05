@@ -52,6 +52,20 @@ Content-Length: 0
 Date: Fri, 05 Oct 2012 10:07:36 GMT
 ```
 
+### retrieve an existing `Privilege` resource (by id)
+`curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/108`
+```
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
+ETag: "3829b42f5fe504ae385ed5f4ee5b1739"
+Last-Modified: Fri, 05 Oct 2012 10:10:22 GMT
+Content-Type: application/json;charset=UTF-8
+Content-Length: 51
+Date: Fri, 05 Oct 2012 10:10:22 GMT
+{"id":108,"name":"newRoleName2","description":null}
+```
+
 
 <h2 id="representations">3. Supported Representations of Resources</h2>
 - supported representations: <br/>
