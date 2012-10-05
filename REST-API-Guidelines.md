@@ -35,3 +35,7 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 
 - all **read operations** REQUIRE the `Accept` header to be set on the request; available options are: `application/xml` and `application/json`
 - all **write operations** REQUIRE the `Content-Type` header to be set on the request; available options are: `application/xml` and `application/json`
+
+
+## Other REST Documentation
+- [[REST API Query Language]]
