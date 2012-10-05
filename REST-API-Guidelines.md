@@ -55,6 +55,8 @@ Date: Fri, 05 Oct 2012 10:07:36 GMT
 ### retrieve an existing `Privilege` resource (by id)
 `curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/108`
 ```
+{"id":108,"name":"newRoleName2","description":null}
+
 HTTP/1.1 200 OK
 Server: Apache-Coyote/1.1
 Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
@@ -63,7 +65,6 @@ Last-Modified: Fri, 05 Oct 2012 10:10:22 GMT
 Content-Type: application/json;charset=UTF-8
 Content-Length: 51
 Date: Fri, 05 Oct 2012 10:10:22 GMT
-{"id":108,"name":"newRoleName2","description":null}
 ```
 
 
