@@ -1,4 +1,11 @@
-## create a new `Privilege` resource
+## Table of Contents
+* [1. Create a new <code>Privilege</code> resource](#create_op)
+* [2. Update the existing <code>Privilege</code> resource](#update_op)
+* [3. Retrieve the existing (updated) <code>Privilege</code> resource (by id) ](#retrieve_op)
+* [4. Delete the existing <code>Privilege</code> resource (by id) ](#delete_op)
+
+
+<h2 id="create_op">1. Create a new <code>Privilege</code> resource</h2>
 `curl --user admin:adminpass -H "Content-Type: application/json" -i --data '{ "name":"newRoleName" }' http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 201 Created
@@ -10,7 +17,7 @@ Content-Length: 0
 Date: Fri, 05 Oct 2012 10:03:21 GMT
 ```
 
-## update the existing `Privilege` resource
+<h2 id="update_op">2. Update the existing <code>Privilege</code> resource</h2>
 `curl --user admin:adminpass -H "Content-Type: application/json" -i -X PUT --data '{ "id":108, "name":"newRoleName2" }' http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 200 OK
@@ -21,7 +28,7 @@ Content-Length: 0
 Date: Fri, 05 Oct 2012 10:07:36 GMT
 ```
 
-## retrieve the existing (updated) `Privilege` resource (by id)
+<h2 id="retrieve_op">3. Retrieve the existing (updated) <code>Privilege</code> resource (by id) </h2>
 `curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/108`
 ```
 {"id":108,"name":"newRoleName2","description":null}
@@ -36,7 +43,7 @@ Content-Length: 51
 Date: Fri, 05 Oct 2012 10:10:22 GMT
 ```
 
-## delete the existing `Privilege` resource (by id)
+<h2 id="delete_op">4. Delete the existing <code>Privilege</code> resource (by id) </h2>
 `curl --user admin:adminpass -i -X DELETE http://localhost:8080/rest-sec/api/privileges/108`
 ```
 HTTP/1.1 204 No Content
