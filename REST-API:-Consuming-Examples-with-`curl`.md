@@ -71,7 +71,7 @@ Date: Fri, 05 Oct 2012 11:36:33 GMT
 ```
 
 - next, use the etag value from the previous response to retrieve the `Privilege` resource again: 
-`curl -H "Accept: application/json" -H "If-None-Match: \"f88dd058fe004909615a64f01be66a7\"" -i http://localhost:8080/rest-sec/api/privileges/1`
+`curl -H "Accept: application/json" -H 'If-None-Match: "f88dd058fe004909615a64f01be66a7"' -i http://localhost:8080/rest-sec/api/privileges/1`
 ```
 HTTP/1.1 304 Not Modified
 Server: Apache-Coyote/1.1
