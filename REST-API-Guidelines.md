@@ -30,7 +30,8 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 
 
 <h2 id="uri_format_foo">2. Practical <code>curl</code> examples</h2>
-### create a new Privilege resource
+### create a new `Privilege` resource
+`curl --user eparaschiv:eparaschiv -H "Content-Type: application/json" -i --data '{ "name":"newRole5" }' http://localhost:8080/rest-sec/api/privileges`
 
 
 <h2 id="representations">3. Supported Representations of Resources</h2>
