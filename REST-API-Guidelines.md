@@ -4,7 +4,7 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 * [Format of the URI for a sample <code>foo</code> resource](#uri_format_foo)
 * [Practical <code>curl</code> examples](#uri_format_foo)
 * [General Notes on URIs and Operations](#general_notes)
-* [Supported Representations of Resources](#representations)
+* [Supported <strong>Representations</strong> of Resources](#representations)
 
 
 <h2 id="uri_format_foo">Format of the URI for a sample <code>foo</code> resource</h2>
