@@ -5,7 +5,7 @@
 * [[REST API: Query Language]]
 * [[REST API: Consuming Examples with `curl`]]
 
-* [[REST API Documentation]]
+* [[REST API: Documentation]]
 
 ## Development Environment Setup
 * [[Eclipse: Setup and Configuration]]
