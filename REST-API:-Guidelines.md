@@ -2,8 +2,8 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 
 ## Table of Contents
 * [1. Format of the URI for a sample <code>foo</code> resource](#uri_format_foo)
-* [2. Practical <code>curl</code> examples](#code_examples)
-* [3. Supported <strong>Representations</strong> of Resources](#representations)
+* [2. Supported <strong>Representations</strong> of Resources](#representations)
+* [3. Practical <code>curl</code> examples](#code_examples)
 * [4. General Notes on URIs and Operations](#general_notes)
 
 
@@ -29,11 +29,7 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 -- `1` is **the id** by which we are retrieving the resource <br/>
 
 
-<h2 id="code_examples">2. Practical <code>curl</code> examples</h2>
-[[REST API: Consuming Examples with `curl`]]
-
-
-<h2 id="representations">3. Supported Representations of Resources</h2>
+<h2 id="representations">2. Supported Representations of Resources</h2>
 - supported representations: <br/>
 -- **JSON** - `application/json` <br/>
 -- **XML** - `application/xml` <br/>
@@ -41,6 +37,10 @@ This is a set of Conventions and Guidelines followed by the REST Security Servic
 - the **default** representation will be `application/xml`
 - all **read operations** supports the `Accept` header to be set on the request
 - all **write operations** supports the `Content-Type` header to be set on the request
+
+
+<h2 id="code_examples">3. Practical <code>curl</code> examples</h2>
+[[REST API: Consuming Examples with `curl`]]
 
 
 <h2 id="general_notes">4. General Notes on URIs and Operations</h2>
