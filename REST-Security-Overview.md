@@ -1,7 +1,6 @@
-
 # Goals
-**REST Security** is a Proof of Concept implementation of a RESTful Service
-**REST Security** also provides a reference implementation for: 
+**REST Security** is a Proof of Concept implementation of a RESTful Service <br/>
+**REST Security** also provides a reference implementation for: <br/>
 - REST Discoverability and HATEOAS <br/> 
 - Basic and Digest Authentication <br/> 
 - support for Multiple Representations (on the same URIs) (JSON, XML) <br/> 
@@ -18,6 +17,7 @@ cd REST
 mvn install
 mvn cargo:run
 ```
+
 
 # Technology Stack
 The project uses the following technologies: <br/>
