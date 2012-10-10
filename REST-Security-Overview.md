@@ -1,6 +1,6 @@
 # Goals
 **REST Security** is a Proof of Concept implementation of a RESTful Service. <br/>
-The project also provides a reference implementation for: <br/>
+The project also provides a reference implementation for: 
 - REST Discoverability and HATEOAS <br/> 
 - Basic and Digest Authentication <br/>
 - ETag support
