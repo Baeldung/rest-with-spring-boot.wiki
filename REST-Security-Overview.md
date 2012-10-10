@@ -1,7 +1,7 @@
-# Overview
 
-This is a **Spring RESTful Service secured with Spring Security** - it provides a Proof of Concept implementation of a REST service with Spring and Spring Security. 
-It also provides a reference implementation in the following connected areas: 
+# Goals
+**REST Security** is a Proof of Concept implementation of a RESTful Service
+**REST Security** also provides a reference implementation for: 
 - REST Discoverability and HATEOAS <br/> 
 - Basic and Digest Authentication <br/> 
 - support for Multiple Representations (on the same URIs) (JSON, XML) <br/> 
@@ -9,6 +9,23 @@ It also provides a reference implementation in the following connected areas:
 - sorting and pagination in REST <br/>
 - Statelessness for REST with Spring <br/> 
 - full integration testing suites at every layer: unit tests, integration tests for the DAO and Service layers, integration tests against the REST service <br/>
+
+
+# Hit the ground running (Demo)
+```
+git clone git://github.com/eugenp/REST.git
+cd REST
+mvn install
+mvn cargo:run
+```
+
+# Technology Stack
+The project uses the following technologies: <br/>
+- **web/REST**: [Spring](http://www.springsource.org/) 3.1.x <br/>
+- **marshalling**: [Jackson](https://github.com/FasterXML/jackson-databind) 2.x (for JSON) and [XStream](http://xstream.codehaus.org/) (for XML) <br/>
+- **persistence**: [Spring Data JPA](http://www.springsource.org/spring-data/jpa) and [Hibernate](http://www.hibernate.org/) 4.1.x <br/>
+- **persistence providers**: h2, MySQL
+- **testing**: [junit](http://www.junit.org/), [hamcrest](http://code.google.com/p/hamcrest/), [mockito](http://code.google.com/p/mockito/), [rest-assured](http://code.google.com/p/rest-assured/) <br/>
 
 
 # REST API Documentation
@@ -19,15 +36,6 @@ It also provides a reference implementation in the following connected areas:
 - Built on Cloudbees: <a href="https://rest-security.ci.cloudbees.com">REST Security Jenkins CI</a> 
 <br/><br/>
 <a href="https://rest-security.ci.cloudbees.com"><img src="http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png"/></a>
-
-
-# Technology Stack
-The project uses the following technologies: <br/>
-- **web/REST**: [Spring](http://www.springsource.org/) 3.1.x <br/>
-- **marshalling**: [Jackson](https://github.com/FasterXML/jackson-databind) 2.x (for JSON) and [XStream](http://xstream.codehaus.org/) (for XML) <br/>
-- **persistence**: [Spring Data JPA](http://www.springsource.org/spring-data/jpa) and [Hibernate](http://www.hibernate.org/) 4.1.x <br/>
-- **persistence providers**: h2, MySQL
-- **testing**: [junit](http://www.junit.org/), [hamcrest](http://code.google.com/p/hamcrest/), [mockito](http://code.google.com/p/mockito/), [rest-assured](http://code.google.com/p/rest-assured/) <br/>
 
 
 # THE PERSISTENCE LAYER (technical notes)
