@@ -1,4 +1,4 @@
-[[Overview of the Project]]
+[[REST Security Overview]]
 
 ## REST API centric documentation
 * [[REST API: Guidelines]]
