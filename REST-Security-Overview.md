@@ -1,10 +1,11 @@
 # Goals
-**REST Security** is a Proof of Concept implementation of a RESTful Service <br/>
-**REST Security** also provides a reference implementation for: <br/>
+**REST Security** is a Proof of Concept implementation of a RESTful Service. <br/>
+The project also provides a reference implementation for: <br/>
 - REST Discoverability and HATEOAS <br/> 
-- Basic and Digest Authentication <br/> 
+- Basic and Digest Authentication <br/>
+- ETag support
 - support for Multiple Representations (on the same URIs) (JSON, XML) <br/> 
-- a full REST based query language for advanced filtering of resources <br/> 
+- a full REST based Query Language for advanced filtering of resources <br/> 
 - sorting and pagination in REST <br/>
 - Statelessness for REST with Spring <br/> 
 - full integration testing suites at every layer: unit tests, integration tests for the DAO and Service layers, integration tests against the REST service <br/>
