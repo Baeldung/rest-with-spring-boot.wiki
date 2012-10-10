@@ -16,8 +16,9 @@ The project also provides a reference implementation for: <br/>
 git clone git://github.com/eugenp/REST.git
 cd REST
 mvn install
-mvn cargo:run
+mvn cargo:run -f sec/pom.xml
 ```
+- **next**: start consuming the service like so: REST [[API: Consuming Examples with `curl`]]
 
 
 # Technology Stack
