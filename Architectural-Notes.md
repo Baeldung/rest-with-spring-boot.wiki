@@ -1,0 +1,30 @@
+
+# THE PERSISTENCE LAYER (technical notes)
+### The DAO layer
+- to create a new DAO, only the interface needs to be created; **Spring Data JPA** will generates the DAO implementation automatically
+- the DAO interface MUST extend the Spring Data managed interface: _JpaRepository_ (with the correct parametrization)
+- the DAO layer is **aware** of the persistence engine it uses; this information MUST be encoded in the name; for **example**: _IPrincipalJpaDAO_ for JPA instead of just _IPrincipalDAO_
+
+
+### The Service layer
+- all Service interfaces MUST extend the _IService_ interface (with the proper parametrization)
+- all Service implementations MUST extend the _AbstractService_ abstract class (with the proper parametrization)
+- extending _AbstractService_ and _IService_ enables a base of consistent and common functionality across services
+- the Service artifacts MUST be annotated with the _@Service_ annotation
+
+- the Service layer is **not aware** of the persistence engine it uses (indirectly); if the persistence engine will change, the DAO artifacts will change, and the service will not
+
+
+# THE WEB LAYER (technical notes)
+### The Controller layer
+- the Controller layer MUST only use the Service layer directly (never the DAO layer)
+- the Controller layer SHOULD not implement any interface
+- the Controller layer MUST extend _AbstractController_ (with the proper parametrization)
+- the Controller artifacts MUST be annotated with the _@Controller_ annotation
+
+
+## Transaction Management and Configuration (technical notes)
+- the Service layer is the transaction owner (and is annotated with _@Transactional_)
+- the default transaction semantics are: propagation REQUIRED, default isolation, rollback on runtime exceptions
+- **NOTE**: the transactional semantics MAY be subject to change
+
