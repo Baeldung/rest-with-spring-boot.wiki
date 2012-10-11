@@ -1,4 +1,3 @@
-
 # Hit the ground running
 ```
 git clone git://github.com/eugenp/REST.git
