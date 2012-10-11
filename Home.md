@@ -7,7 +7,8 @@
 
 * [[REST API: Documentation]]
 
-## Development Environment Setup
+## Development Environment Setup and Ops
+* [[Building and Running REST Security]]
 * [[Eclipse: Setup and Configuration]]
 
 ## VM Setup and Deployment
