@@ -21,7 +21,7 @@ mvn cargo:run -f sec/pom.xml
 
 - **next**: start consuming the service like so: [REST API: Consuming Examples with `curl`](https://github.com/eugenp/REST/wiki/REST-API%3A-Consuming-Examples-with-%60curl%60)
 
-- for **more advanced Build/Run Scenarios**: [[Building REST Security]]
+- for **more advanced Build/Run Scenarios**: [[Building and Running REST Security]]
 
 
 # Technology Stack
