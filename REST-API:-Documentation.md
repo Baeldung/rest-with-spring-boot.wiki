@@ -113,6 +113,13 @@
         <td>None</td>
         <td>Yes</td>
     </tr>
+    <tr>
+        <td><b>COUNT</b> <i>/roles/count</i></td>
+        <td>Count all <i>Role</i> resources</td>
+        <td>200, 409</td>
+        <td>None</td>
+        <td>No</td>
+    </tr>
 </table>
 
 
@@ -168,6 +175,13 @@
         <td>204, 404, 409</td>
         <td>None</td>
         <td>Yes</td>
+    </tr>
+    <tr>
+        <td><b>COUNT</b> <i>/privileges/count</i></td>
+        <td>Count all <i>Privilege</i> resources</td>
+        <td>200, 409</td>
+        <td>None</td>
+        <td>No</td>
     </tr>
 </table>
 
