@@ -9,7 +9,7 @@
     </tr>
     <tr>
         <td><b>GET</b> <i>/users <br/> 
-        (+ optional pagination, sorting)</i></td>
+        (<a href="https://github.com/eugenp/REST/wiki/REST-API:-Consuming-Examples-with-%60curl%60#wiki-getall_pag_sort">+ optional pagination, sorting</a>)</i></td>
         <td>Retrieve all <i>Users</i></b></td>
         <td>200, 400</td>
         <td>None</td>
@@ -64,7 +64,7 @@
     </tr>
     <tr>
         <td><b>GET</b> <i>/roles <br/> 
-        (+ optional pagination, sorting)</i></td>
+        (<a href="https://github.com/eugenp/REST/wiki/REST-API:-Consuming-Examples-with-%60curl%60#wiki-getall_pag_sort">+ optional pagination, sorting</a>)</i></td>
         <td>Retrieve all <i>Roles</i></b></td>
         <td>200, 400</td>
         <td>None</td>
@@ -120,7 +120,7 @@
     </tr>
     <tr>
         <td><b>GET</b> <i>/privileges <br/> 
-        (+ optional pagination, sorting)</i></td>
+        (<a href="https://github.com/eugenp/REST/wiki/REST-API:-Consuming-Examples-with-%60curl%60#wiki-getall_pag_sort">+ optional pagination, sorting</a>)</i></td>
         <td>Retrieve all <i>Privilege</i></b></td>
         <td>200, 400</td>
         <td>None</td>
