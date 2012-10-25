@@ -113,8 +113,13 @@ Date: Thu, 25 Oct 2012 12:19:22 GMT
 
 <h2 id="getall_sort">Retrieving ALL existing <code>Privilege</code> resources, sorted </h2>
 
-`curl -G -H "Accept: application/json" -d sortBy=ASC -i http://localhost:8080/rest-sec/api/privileges`
+`curl -G -H "Accept: application/json" -d sortBy=name -dsortOrder=ASC -i http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 200 OK
-...
+Server: Apache-Coyote/1.1
+ETag: "33713ec8df41086de919d5c29fef53df"
+Last-Modified: Thu, 25 Oct 2012 12:55:53 GMT
+Content-Type: application/json;charset=UTF-8
+Content-Length: 165
+Date: Thu, 25 Oct 2012 12:55:53 GMT
 ```
