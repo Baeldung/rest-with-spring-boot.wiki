@@ -123,3 +123,17 @@ Content-Type: application/json;charset=UTF-8
 Content-Length: 165
 Date: Thu, 25 Oct 2012 12:55:53 GMT
 ```
+
+<h2 id="getall_pag_sort">Retrieving ALL existing <code>Privilege</code> resources, paginated and sorted </h2>
+
+`curl -G -H "Accept: application/json" -d page=0 -d size=2 -d sortBy=name -dsortOrder=ASC -i http://localhost:8080/rest-sec/api/privileges`
+```
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Link: <http://localhost:8080/rest-sec/api/privileges?page=1&size=2>; rel="next", <http://localhost:8080/rest-sec/api/privileges?page=2&size=2>; rel="last"
+ETag: "f8f3a9d052f91e8998af812f5e1649c8"
+Last-Modified: Thu, 25 Oct 2012 13:01:17 GMT
+Content-Type: application/json;charset=UTF-8
+Content-Length: 112
+Date: Thu, 25 Oct 2012 13:01:17 GMT
+```
