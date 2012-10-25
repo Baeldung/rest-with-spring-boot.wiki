@@ -4,8 +4,10 @@
 * [3. Retrieve the existing (updated) <code>Privilege</code> resource (by id) ](#retrieve_op)
 * [4. Delete the existing <code>Privilege</code> resource (by id) ](#delete_op)
 * [5. Caching (Etags) - Retrieving the existing <code>Privilege</code> resource (by id) ](#etag_op)
+
 * [6. Retrieve all <code>Privilege</code> resources paginated ](#getall_pag)
 * [7. Retrieve all <code>Privilege</code> resources sorted ](#getall_sort)
+* [8. Retrieve all <code>Privilege</code> resources paginated and sorted ](#getall_pag_sort)
 
 
 <h2 id="create_op">1. Create a new <code>Privilege</code> resource</h2>
