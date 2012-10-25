@@ -4,6 +4,7 @@
 * [3. Retrieve the existing (updated) <code>Privilege</code> resource (by id) ](#retrieve_op)
 * [4. Delete the existing <code>Privilege</code> resource (by id) ](#delete_op)
 * [5. Caching (Etags) - Retrieving the existing <code>Privilege</code> resource (by id) ](#etag_op)
+* [6. Retrieve all <code>Privilege</code> resources (+pagination, sorting) ](#getall_pag_sort)
 
 
 <h2 id="create_op">1. Create a new <code>Privilege</code> resource</h2>
@@ -78,4 +79,19 @@ Server: Apache-Coyote/1.1
 Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
 ETag: "f88dd058fe004909615a64f01be66a7"
 Date: Fri, 05 Oct 2012 11:37:55 GMT
+```
+
+
+<h2 id="getall_pag_sort">Retrieving the existing <code>Privilege</code> resources </h2>
+
+`curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/1`
+```
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
+ETag: "f88dd058fe004909615a64f01be66a7"
+Last-Modified: Fri, 05 Oct 2012 11:36:33 GMT
+Content-Type: application/json;charset=UTF-8
+Content-Length: 52
+Date: Fri, 05 Oct 2012 11:36:33 GMT
 ```
