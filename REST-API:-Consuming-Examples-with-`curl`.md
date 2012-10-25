@@ -82,16 +82,16 @@ Date: Fri, 05 Oct 2012 11:37:55 GMT
 ```
 
 
-<h2 id="getall_pag_sort">Retrieving the existing <code>Privilege</code> resources </h2>
+<h2 id="getall_pag_sort">Retrieving ALL existing <code>Privilege</code> resources, paginated </h2>
 
-`curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/1`
+`curl -G -H "Accept: application/json" -d page=0 -d size=2 -i http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 200 OK
 Server: Apache-Coyote/1.1
-Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
-ETag: "f88dd058fe004909615a64f01be66a7"
-Last-Modified: Fri, 05 Oct 2012 11:36:33 GMT
+Link: <http://localhost:8080/rest-sec/api/privileges?page=1&size=2>; rel="next", <http://localhost:8080/rest-sec/api/privileges?page=2&size=2>; rel="last"
+ETag: "7a4847d7a3294595ed185d695a1afaa5"
+Last-Modified: Thu, 25 Oct 2012 12:19:22 GMT
 Content-Type: application/json;charset=UTF-8
-Content-Length: 52
-Date: Fri, 05 Oct 2012 11:36:33 GMT
+Content-Length: 107
+Date: Thu, 25 Oct 2012 12:19:22 GMT
 ```
