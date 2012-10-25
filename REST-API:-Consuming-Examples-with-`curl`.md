@@ -4,7 +4,8 @@
 * [3. Retrieve the existing (updated) <code>Privilege</code> resource (by id) ](#retrieve_op)
 * [4. Delete the existing <code>Privilege</code> resource (by id) ](#delete_op)
 * [5. Caching (Etags) - Retrieving the existing <code>Privilege</code> resource (by id) ](#etag_op)
-* [6. Retrieve all <code>Privilege</code> resources (+pagination, sorting) ](#getall_pag_sort)
+* [6. Retrieve all <code>Privilege</code> resources paginated ](#getall_pag)
+* [7. Retrieve all <code>Privilege</code> resources sorted ](#getall_sort)
 
 
 <h2 id="create_op">1. Create a new <code>Privilege</code> resource</h2>
@@ -94,4 +95,26 @@ Last-Modified: Thu, 25 Oct 2012 12:19:22 GMT
 Content-Type: application/json;charset=UTF-8
 Content-Length: 107
 Date: Thu, 25 Oct 2012 12:19:22 GMT
+```
+
+<h2 id="getall_pag">Retrieving ALL existing <code>Privilege</code> resources, paginated </h2>
+
+`curl -G -H "Accept: application/json" -d page=0 -d size=2 -i http://localhost:8080/rest-sec/api/privileges`
+```
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Link: <http://localhost:8080/rest-sec/api/privileges?page=1&size=2>; rel="next", <http://localhost:8080/rest-sec/api/privileges?page=2&size=2>; rel="last"
+ETag: "7a4847d7a3294595ed185d695a1afaa5"
+Last-Modified: Thu, 25 Oct 2012 12:19:22 GMT
+Content-Type: application/json;charset=UTF-8
+Content-Length: 107
+Date: Thu, 25 Oct 2012 12:19:22 GMT
+```
+
+<h2 id="getall_sort">Retrieving ALL existing <code>Privilege</code> resources, sorted </h2>
+
+`curl -G -H "Accept: application/json" -d sortBy=ASC -i http://localhost:8080/rest-sec/api/privileges`
+```
+HTTP/1.1 200 OK
+...
 ```
