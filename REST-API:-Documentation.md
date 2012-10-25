@@ -51,6 +51,13 @@
         <td>None</td>
         <td>Yes</td>
     </tr> 
+    <tr>
+        <td><b>COUNT</b> <i>/users/count</i></td>
+        <td>Count all <i>User</i> resources</td>
+        <td>200, 409</td>
+        <td>None</td>
+        <td>No</td>
+    </tr>
 </table>
 
 # Role
