@@ -37,3 +37,65 @@ https://github.com/eugenp/REST/tree/master/eclipse
 ```
 
 - in the `Environment` tab, add: `envTarget=dev`
+
+
+
+## Eclipse - Editors Configuration
+### General
+- Menu: _Window > Preferences > General > Workspace_:
+    - **set**: `Text file encoding` to **UTF-8**
+    - **set**: `New text file line delimiter` to:
+        - **Default (UNIX)** on Linux or Mac
+        - **Default (Windows)** on Windows
+
+**Note:** use the combobox for encoding, do not enter the value from keyboard.
+
+**Note:** Eclipse **does not** honor the `New text file line delimiter` setting for files in `.settings` directory and always uses native line endings. Therefore to keep all the line endings in the repository consistent native line endings should be used. To keep Linux <-> Windows interoperability conversion will be performed by git. 
+
+### Java
+- Download: https://github.com/jasonkolb/Launchpad/tree/master/eclipse
+- Menu: _Window > Preferences > Java > Code Style > Formatter > Import_, choose the file downloaded above (same for the JS formatter)
+
+### HTML
+- Menu: _Window > Preferences > Web > HTML Files > Editor_
+- **set**: `Line Width` to **180**
+- **check**: `Align final bracket in multi-line element tags`
+- **check**: `Indent using spaces`
+    - **set**: `Indentation size` to **2**
+- **remove**: `input` from Inline Elements
+- **uncheck**: everything else (from the Formatting section)
+
+### XML
+- Menu: _Window > Preferences > XML > XML Files > Editor_
+- **set**: `Line Width` to **180**
+- **check**: `Align final bracket in multi-line element tags`
+- **check**: `Format comments`
+    - **check**: `Join lines`
+- **check**: `Indent using spaces`
+    - **set**: `Indentation size` to **2**
+- **uncheck**: everything else (from the Formatting section)
+
+## Eclipse - Other TODOs
+- Define the JDK Eclipse uses (by default, Eclipse only has the JRE defined)
+
+### Eclipse - How to install plug-ins
+
+Eclipse plug-ings are installed and updated from so-called _update sites_. Please use the update site url **exactly as provided**, sometimes there is a trailing slash, sometimes not.
+
+- Menu: _Help > Install New Software_
+- Check whether update site of your plug-in is listed in the drop-down left to the **Add** button.
+- If not, press _Add_:
+    - Fill in a reasonable name for the repository in the _Name_ field
+    - Put the update site **exactly as provided** into the URL field.
+    - Press _Ok_
+- Select the update site of your plug-in from the drop-down list.
+- Check the checkbox(es) next to the plugin(s) you require
+- Press _Next_
+- Accept the license
+- Wait for the installation to finish and restart the IDE.
+
+## Step by Step instructions on setting up/building a Project
+
+- Clone the git repository
+- Build the project from the command prompt using: `mvn install`
+- Import the project in to Eclipse using the menu option: _File > Import > General > Existing projects in to workspace_
