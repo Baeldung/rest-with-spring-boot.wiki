@@ -1,3 +1,4 @@
+
 ### WHEN creating a new `Privilege` Resource THEN the URI of the newly created Resource should be discoverable
 
 `curl --user admin@fake.com:adminpass -H "Content-Type: application/json" -i --data '{ "name":"newRoleName" }' http://localhost:8080/rest-sec/api/privileges`
@@ -9,6 +10,21 @@ ETag: "d41d8cd98f00b204e9800998ecf8427e"
 Last-Modified: Fri, 05 Oct 2012 10:03:21 GMT
 Content-Length: 0
 Date: Fri, 05 Oct 2012 10:03:21 GMT
+```
+
+
+### WHEN retrieving a single Resource THEN the URI to retrieve the entire collection should be discoverable (via the `collection` rel)
+
+`curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/1`
+```
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
+ETag: "f88dd058fe004909615a64f01be66a7"
+Last-Modified: Tue, 27 Nov 2012 12:52:15 GMT
+Content-Type: application/json;charset=UTF-8
+Content-Length: 52
+Date: Tue, 27 Nov 2012 12:52:15 GMT
 ```
 
 
