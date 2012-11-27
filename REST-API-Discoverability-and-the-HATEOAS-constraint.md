@@ -1,3 +1,4 @@
+
 ### WHEN retrieving a single Resource THEN the URI to retrieve the entire collection should be discoverable (via the `collection` rel)
 
 `curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/1`
@@ -20,6 +21,20 @@ Link: <http://localhost:8080/rest-sec/api/privileges/q=name=something>; rel="col
 ETag: "48aabf4c2951118e754d7bf15f2c1cde"
 Content-Type: application/json;charset=UTF-8
 Content-Length: 165
+```
+
+
+### WHEN retrieving a all Resources paginated THEN the URIs to the next, previous, first and last page should be discoverable (via the `prev`,`next`, `first`, `last` rels)
+
+`curl -G -H "Accept: application/json" -d page=0 -d size=1 -i http://localhost:8080/rest-sec/api/privileges`
+
+```
+HTTP/1.1 200 OK
+Server: Apache-Coyote/1.1
+Link: <http://localhost:8080/rest-sec/api/privileges?page=1&size=1>; rel="next", <http://localhost:8080/rest-sec/api/privileges?page=3&size=1>; rel="last"
+ETag: "bce04468b7a9343b0ec4e5fdf791f9fa"
+Content-Type: application/json;charset=UTF-8
+Content-Length: 54
 ```
 
 
