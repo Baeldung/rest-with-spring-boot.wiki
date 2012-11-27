@@ -13,7 +13,6 @@
 `curl --user admin:adminpass -H "Content-Type: application/json" -i --data '{ "name":"newRoleName" }' http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 201 Created
-Server: Apache-Coyote/1.1
 Location: http://localhost:8080/rest-sec/api/privileges/108
 ETag: "d41d8cd98f00b204e9800998ecf8427e"
 Last-Modified: Fri, 05 Oct 2012 10:03:21 GMT
@@ -25,7 +24,6 @@ Date: Fri, 05 Oct 2012 10:03:21 GMT
 `curl --user admin:adminpass -H "Content-Type: application/json" -i -X PUT --data '{ "id":108, "name":"newRoleName2" }' http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 200 OK
-Server: Apache-Coyote/1.1
 ETag: "d41d8cd98f00b204e9800998ecf8427e"
 Last-Modified: Fri, 05 Oct 2012 10:07:36 GMT
 Content-Length: 0
@@ -38,7 +36,6 @@ Date: Fri, 05 Oct 2012 10:07:36 GMT
 {"id":108,"name":"newRoleName2","description":null}
 
 HTTP/1.1 200 OK
-Server: Apache-Coyote/1.1
 Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
 ETag: "3829b42f5fe504ae385ed5f4ee5b1739"
 Last-Modified: Fri, 05 Oct 2012 10:10:22 GMT
@@ -51,7 +48,6 @@ Date: Fri, 05 Oct 2012 10:10:22 GMT
 `curl --user admin:adminpass -i -X DELETE http://localhost:8080/rest-sec/api/privileges/108`
 ```
 HTTP/1.1 204 No Content
-Server: Apache-Coyote/1.1
 ETag: "d41d8cd98f00b204e9800998ecf8427e"
 Last-Modified: Fri, 05 Oct 2012 10:32:02 GMT
 Date: Fri, 05 Oct 2012 10:32:02 GMT
@@ -64,7 +60,6 @@ Date: Fri, 05 Oct 2012 10:32:02 GMT
 `curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/1`
 ```
 HTTP/1.1 200 OK
-Server: Apache-Coyote/1.1
 Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
 ETag: "f88dd058fe004909615a64f01be66a7"
 Last-Modified: Fri, 05 Oct 2012 11:36:33 GMT
@@ -77,7 +72,6 @@ Date: Fri, 05 Oct 2012 11:36:33 GMT
 `curl -H "Accept: application/json" -H 'If-None-Match: "f88dd058fe004909615a64f01be66a7"' -i http://localhost:8080/rest-sec/api/privileges/1`
 ```
 HTTP/1.1 304 Not Modified
-Server: Apache-Coyote/1.1
 Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
 ETag: "f88dd058fe004909615a64f01be66a7"
 Date: Fri, 05 Oct 2012 11:37:55 GMT
@@ -89,7 +83,6 @@ Date: Fri, 05 Oct 2012 11:37:55 GMT
 `curl -G -H "Accept: application/json" -d page=0 -d size=2 -i http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 200 OK
-Server: Apache-Coyote/1.1
 Link: <http://localhost:8080/rest-sec/api/privileges?page=1&size=2>; rel="next", <http://localhost:8080/rest-sec/api/privileges?page=2&size=2>; rel="last"
 ETag: "7a4847d7a3294595ed185d695a1afaa5"
 Last-Modified: Thu, 25 Oct 2012 12:19:22 GMT
@@ -104,7 +97,6 @@ Date: Thu, 25 Oct 2012 12:19:22 GMT
 `curl -G -H "Accept: application/json" -d sortBy=name -dsortOrder=ASC -i http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 200 OK
-Server: Apache-Coyote/1.1
 ETag: "33713ec8df41086de919d5c29fef53df"
 Last-Modified: Thu, 25 Oct 2012 12:55:53 GMT
 Content-Type: application/json;charset=UTF-8
@@ -117,7 +109,6 @@ Date: Thu, 25 Oct 2012 12:55:53 GMT
 `curl -G -H "Accept: application/json" -d page=0 -d size=2 -d sortBy=name -dsortOrder=ASC -i http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 200 OK
-Server: Apache-Coyote/1.1
 Link: <http://localhost:8080/rest-sec/api/privileges?page=1&size=2>; rel="next", <http://localhost:8080/rest-sec/api/privileges?page=2&size=2>; rel="last"
 ETag: "f8f3a9d052f91e8998af812f5e1649c8"
 Last-Modified: Thu, 25 Oct 2012 13:01:17 GMT
