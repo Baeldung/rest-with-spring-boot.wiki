@@ -1,4 +1,4 @@
-### Create a new `Privilege` resource should allow the URI of the newly created Resource to be discoverable
+### WHEN creating a new `Privilege` Resource THEN the URI of the newly created Resource should be discoverable
 
 `curl --user admin@fake.com:adminpass -H "Content-Type: application/json" -i --data '{ "name":"newRoleName" }' http://localhost:8080/rest-sec/api/privileges`
 ```
@@ -12,7 +12,7 @@ Date: Fri, 05 Oct 2012 10:03:21 GMT
 ```
 
 
-### Consume `/privilege` should redirect to the correct URI: `/privileges`
+### WHEN consuming the wrong (but close) URI (ex. `/privilege`) THEN the correct URI (ex. `/privileges`) should be discoverable (via redirect)
 
 `curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privilege`
 ```
