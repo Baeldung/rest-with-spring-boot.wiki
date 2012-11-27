@@ -1,3 +1,7 @@
+# Resources
+- Technical forum: [rest-security google group](https://groups.google.com/forum/#!forum/restsec)
+- Docs: [Main wiki](https://github.com/eugenp/REST/wiki) 
+
 # Goals
 **REST Security** is a Proof of Concept implementation of a RESTful Service. <br/>
 The project also provides a reference implementation for: 
