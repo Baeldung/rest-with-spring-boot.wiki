@@ -10,7 +10,7 @@
 
 
 <h2 id="create_op">1. Create a new <code>Privilege</code> resource</h2>
-`curl --user admin:adminpass -H "Content-Type: application/json" -i --data '{ "name":"newRoleName" }' http://localhost:8080/rest-sec/api/privileges`
+`curl --user admin@fake.com:adminpass -H "Content-Type: application/json" -i --data '{ "name":"newRoleName" }' http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 201 Created
 Location: http://localhost:8080/rest-sec/api/privileges/108
@@ -19,7 +19,7 @@ Content-Length: 0
 ```
 
 <h2 id="update_op">2. Update the existing <code>Privilege</code> resource</h2>
-`curl --user admin:adminpass -H "Content-Type: application/json" -i -X PUT --data '{ "id":108, "name":"newRoleName2" }' http://localhost:8080/rest-sec/api/privileges`
+`curl --user admin@fake.com:adminpass -H "Content-Type: application/json" -i -X PUT --data '{ "id":108, "name":"newRoleName2" }' http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 200 OK
 ETag: "d41d8cd98f00b204e9800998ecf8427e"
@@ -39,7 +39,7 @@ Content-Length: 51
 ```
 
 <h2 id="delete_op">4. Delete the existing <code>Privilege</code> resource (by id) </h2>
-`curl --user admin:adminpass -i -X DELETE http://localhost:8080/rest-sec/api/privileges/108`
+`curl --user admin@fake.com:adminpass -i -X DELETE http://localhost:8080/rest-sec/api/privileges/108`
 ```
 HTTP/1.1 204 No Content
 ETag: "d41d8cd98f00b204e9800998ecf8427e"
