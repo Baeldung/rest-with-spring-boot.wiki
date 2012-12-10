@@ -13,13 +13,13 @@
 `curl --user admin@fake.com:adminpass -H "Content-Type: application/json" -i --data '{ "name":"newRoleName" }' http://localhost:8080/rest-sec/api/privileges`
 ```
 HTTP/1.1 201 Created
-Location: http://localhost:8080/rest-sec/api/privileges/108
+Location: http://localhost:8080/rest-sec/api/privileges/7
 ETag: "d41d8cd98f00b204e9800998ecf8427e"
 Content-Length: 0
 ```
 
 <h2 id="update_op">2. Update the existing <code>Privilege</code> resource</h2>
-`curl --user admin@fake.com:adminpass -H "Content-Type: application/json" -i -X PUT --data '{ "id":108, "name":"newRoleName2" }' http://localhost:8080/rest-sec/api/privileges`
+curl --user admin@fake.com:adminpass -H "Content-Type: application/json" -i -X PUT --data '{ "id":7, "name":"newRoleName2", "description":"theNewDescription" }' http://localhost:8080/rest-sec/api/privileges/7
 ```
 HTTP/1.1 200 OK
 ETag: "d41d8cd98f00b204e9800998ecf8427e"
@@ -27,9 +27,9 @@ Content-Length: 0
 ```
 
 <h2 id="retrieve_op">3. Retrieve the existing (updated) <code>Privilege</code> resource (by id) </h2>
-`curl -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/108`
+`curl --user admin@fake.com:adminpass -H "Accept: application/json" -i http://localhost:8080/rest-sec/api/privileges/7`
 ```
-{"id":108,"name":"newRoleName2","description":null}
+{"id":7,"name":"newRoleName2","description":null}
 
 HTTP/1.1 200 OK
 Link: <http://localhost:8080/rest-sec/api/privileges>; rel="collection"
@@ -39,7 +39,7 @@ Content-Length: 51
 ```
 
 <h2 id="delete_op">4. Delete the existing <code>Privilege</code> resource (by id) </h2>
-`curl --user admin@fake.com:adminpass -i -X DELETE http://localhost:8080/rest-sec/api/privileges/108`
+`curl --user admin@fake.com:adminpass -i -X DELETE http://localhost:8080/rest-sec/api/privileges/7`
 ```
 HTTP/1.1 204 No Content
 ETag: "d41d8cd98f00b204e9800998ecf8427e"
