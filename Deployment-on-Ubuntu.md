@@ -14,14 +14,22 @@ sudo apt-get install -y libtool autoconf automake
 sudo chown -Rf ubuntu:ubuntu /opt/
 ```
 
-## Set up JAVA
+## Set up the Oracle JDK
 
 ```
 sudo apt-get purge openjdk* --assume-yes
 cd ~/
-
 wget https://github.com/flexiondotorg/oab-java6/raw/0.2.6/oab-java.sh -O oab-java.sh
 chmod +x oab-java.sh
+```
+### JDK 7
+```
 sudo ./oab-java.sh -7
 sudo apt-get install oracle-java7-jdk
+```
+
+### JDK 6
+```
+sudo ./oab-java.sh
+sudo apt-get install sun-java6-jdk
 ```
