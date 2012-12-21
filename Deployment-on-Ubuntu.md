@@ -1,4 +1,3 @@
-
 # Create a new EC2 instance
 - from: http://cloud-images.ubuntu.com/releases/precise/release/
 - Ubuntu 64-bit AMI: ami-137bcf7a
