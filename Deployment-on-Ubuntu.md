@@ -22,11 +22,16 @@ cd ~/
 wget https://github.com/flexiondotorg/oab-java6/raw/0.2.6/oab-java.sh -O oab-java.sh
 chmod +x oab-java.sh
 ```
+- **note**: this may be a fixed alternative: `https://raw.github.com/helterscelter/oab-java6/master/oab-java.sh`
+
+
 ### JDK 7
 ```
-sudo ./oab-java.sh -7
+sudo echo "" > /home/charlie/oab-java.sh.log
+sudo ./oab-java.sh -c -7
 sudo apt-get install oracle-java7-jdk
 ```
+
 
 ### JDK 6
 ```
