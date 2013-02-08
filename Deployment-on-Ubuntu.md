@@ -19,7 +19,7 @@ sudo chown -Rf ubuntu:ubuntu /opt/
 ```
 sudo apt-get purge openjdk* --assume-yes
 cd ~/
-wget https://github.com/flexiondotorg/oab-java6/raw/0.2.6/oab-java.sh -O oab-java.sh
+wget https://github.com/flexiondotorg/oab-java6/raw/0.2.7/oab-java.sh -O oab-java.sh
 chmod +x oab-java.sh
 ```
 - **note**: this may be a fixed alternative: `https://raw.github.com/helterscelter/oab-java6/master/oab-java.sh`
