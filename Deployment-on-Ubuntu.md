@@ -27,6 +27,7 @@ chmod +x oab-java.sh
 
 ### JDK 7
 ```
+sudo chown ubuntu:ubuntu /home/charlie/oab-java.sh.log
 sudo echo "" > /home/charlie/oab-java.sh.log
 sudo ./oab-java.sh -c -7
 sudo apt-get install oracle-java7-jdk
