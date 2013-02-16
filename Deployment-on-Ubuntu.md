@@ -9,8 +9,7 @@
 ```
 sudo apt-get update
 sudo apt-get upgrade -y
-sudo apt-get install -y vim htop git curl iotop
-sudo apt-get install -y libtool autoconf automake
+sudo apt-get install -y vim htop git libtool autoconf automake curl iotop sysstat nmap build-essential nethogs
 sudo chown -Rf ubuntu:ubuntu /opt/
 ```
 
