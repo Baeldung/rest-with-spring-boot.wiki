@@ -8,9 +8,9 @@ Setup: MySQL
 ```
 mysql -u root -p
 
-create user stackUser@localhost identified by 'stackmy5ql';
+create user restUser@localhost identified by 'somepass';
 
-CREATE schema if not exists stackexchange_prod;
+CREATE schema if not exists rest_prod;
 
-GRANT ALL ON *.* TO stackUser;
+GRANT ALL ON *.* TO restUser;
 ``` 
