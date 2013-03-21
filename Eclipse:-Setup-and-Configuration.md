@@ -12,9 +12,7 @@
 
 ## Eclipse Configuration <br/>
 ### set up Eclipse formatter
-- the code formatter is located here: 
-https://github.com/eugenp/REST/tree/master/eclipse
-
+- import [the code formatter from the course repository](https://github.com/eugenp/REST/tree/master/eclipse) into Eclipse
 - _Preferences - Java - Code Style - Formatter - Import_
 
 
