@@ -1,4 +1,3 @@
-
 # Eclipse: Setup and Configuration
 
 ## Eclipse Distro
