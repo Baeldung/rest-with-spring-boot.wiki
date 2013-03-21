@@ -1,12 +1,14 @@
+
 # Eclipse: Setup and Configuration
-- note: Eclipse 3.x (EE) is recommended for development (Eclipse STS can also be used) <br/>
 
-## Eclipse Plugins
-### the `m2e` plugin: 
-- list of install URIs: http://eclipse.org/m2e/download/
+## Eclipse Distro
+- recommended: Eclipse STS ([download](http://www.springsource.org/sts))
+- other options: Eclipse 3.x EE can also be used (but it requires some additional setup) <br/>
 
-### the `m2e-wtp` plugin (`m2e` plugin required for this)
-- list of install URIs: http://www.eclipse.org/m2e-wtp/download/
+
+## Eclipse Plugins (already included in Eclipse STS)
+- the `m2e` plugin - [install URLs](http://eclipse.org/m2e/download/)
+- the `m2e-wtp` plugin (`m2e` plugin required for this) - [install URLs](http://www.eclipse.org/m2e-wtp/download/)
 
 
 ## Eclipse Configuration <br/>
