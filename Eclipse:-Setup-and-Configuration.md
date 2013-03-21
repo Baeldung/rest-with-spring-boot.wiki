@@ -34,8 +34,10 @@
 -Dorg.apache.coyote.USE_CUSTOM_STATUS_MSG_IN_HEADER=true
 ```
 
-- in the `Environment` tab, add: `envTarget=dev`
 
+## Eclipse - Other TODOs
+- Define the JDK Eclipse uses (by default, Eclipse only has the JRE defined)
+- Import the project in to Eclipse using the menu option: _File > Import > General > Existing projects in to workspace_
 
 
 ## Eclipse - Editors Configuration
@@ -72,28 +74,3 @@
 - **check**: `Indent using spaces`
     - **set**: `Indentation size` to **2**
 - **uncheck**: everything else (from the Formatting section)
-
-## Eclipse - Other TODOs
-- Define the JDK Eclipse uses (by default, Eclipse only has the JRE defined)
-
-### Eclipse - How to install plug-ins
-
-Eclipse plug-ings are installed and updated from so-called _update sites_. Please use the update site url **exactly as provided**, sometimes there is a trailing slash, sometimes not.
-
-- Menu: _Help > Install New Software_
-- Check whether update site of your plug-in is listed in the drop-down left to the **Add** button.
-- If not, press _Add_:
-    - Fill in a reasonable name for the repository in the _Name_ field
-    - Put the update site **exactly as provided** into the URL field.
-    - Press _Ok_
-- Select the update site of your plug-in from the drop-down list.
-- Check the checkbox(es) next to the plugin(s) you require
-- Press _Next_
-- Accept the license
-- Wait for the installation to finish and restart the IDE.
-
-## Step by Step instructions on setting up/building a Project
-
-- Clone the git repository
-- Build the project from the command prompt using: `mvn install`
-- Import the project in to Eclipse using the menu option: _File > Import > General > Existing projects in to workspace_
