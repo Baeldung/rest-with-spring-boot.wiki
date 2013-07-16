@@ -1,12 +1,14 @@
 ## Setup Tomcat
 ```
 sudo su ubuntu
+/opt/tomcat/bin/catalina.sh stop
+sleep 1
 cd /opt/
 sudo rm -rf tomcat
-sudo wget http://apache.imsam.info/tomcat/tomcat-7/v7.0.37/bin/apache-tomcat-7.0.37.tar.gz
-sudo tar -xvf apache-tomcat-7.0.37.tar.gz
-sudo rm apache-tomcat-7.0.37.tar.gz
-sudo mv apache-tomcat-7.0.37 tomcat
+sudo wget http://apache.imsam.info/tomcat/tomcat-7/v7.0.42/bin/apache-tomcat-7.0.42.tar.gz
+sudo tar -xvf apache-tomcat-7.0.42.tar.gz
+sudo rm apache-tomcat-7.0.42.tar.gz
+sudo mv apache-tomcat-7.0.42 tomcat
 sudo mkdir -p /var/log/tomcat
 sudo mkdir -p /var/cache/tomcat
 sudo chown -Rf ubuntu:ubuntu /var/log/tomcat
