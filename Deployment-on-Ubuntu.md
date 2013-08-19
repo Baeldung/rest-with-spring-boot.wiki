@@ -9,7 +9,7 @@
 ```
 sudo apt-get update
 sudo apt-get upgrade -y
-sudo apt-get install -y vim htop git libtool autoconf automake curl iotop sysstat nmap build-essential nethogs
+sudo apt-get install -y vim htop git libtool autoconf automake curl iotop sysstat nmap build-essential nethogs s3cmd
 sudo chown -Rf ubuntu:ubuntu /opt/
 ```
 
