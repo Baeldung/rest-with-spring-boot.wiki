@@ -1,17 +1,19 @@
 ## Set up Maven
 
 ```
+MAVEN=apache-maven-3.2.3
+MAVEN_URL=http://apache.mirrors.hoobly.com/maven/maven-3/3.2.3/binaries/apache-maven-3.2.3-bin.tar.gz
 sudo su ubuntu
 cd /opt
-sudo rm -rf maven
-sudo rm apache-maven-3.0.4-bin.tar.gz
-sudo rm -rf apache-maven-3.0.4-bin
-sudo rm -rf maven
-sudo wget http://mirrors.hostingromania.ro/apache.org/maven/maven-3/3.0.4/binaries/apache-maven-3.0.4-bin.tar.gz
-sudo tar -zxf apache-maven-3.0.4-bin.tar.gz
-sudo rm apache-maven-3.0.4-bin.tar.gz
-sudo mv apache-maven-3.0.4/ maven/
+rm -rf maven
+rm $MAVEN-bin.tar.gz
+rm -rf $MAVEN-bin
+rm -rf maven
+wget $MAVEN_URL
+tar -zxf $MAVEN-bin.tar.gz
+rm $MAVEN-bin.tar.gz
+mv $MAVEN/ maven/
 sudo sh -c "echo 'export PATH=$PATH:/opt/maven/bin' >> /etc/profile.d/add_maven_to_path.sh"
 export PATH=$PATH:/opt/maven/bin
-sudo chown ubuntu:ubuntu /opt/maven
+chown ubuntu:ubuntu /opt/maven
 ```
