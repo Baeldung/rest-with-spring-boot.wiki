@@ -1,6 +1,6 @@
 ## Setup Tomcat
 ```
-TOMCAT_INSTALL_DIR=/opt/uptake/tomcat/
+TOMCAT_INSTALL_DIR=/opt/
 TOMCAT=apache-tomcat-7.0.56
 TOMCAT_URL=http://mirrors.ibiblio.org/apache/tomcat/tomcat-7/v7.0.56/bin/apache-tomcat-7.0.56.zip
 
