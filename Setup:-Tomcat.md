@@ -14,8 +14,8 @@ rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/docs/
 rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/examples/
 rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/host-manager/
 
-// rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/manager/
-// note - necessary for remote deployments
+- optional: 
+mv $TOMCAT_INSTALL_DIR/$TOMCAT/ $TOMCAT_INSTALL_DIR/tomcat/
 ```
 
 - automatically start on startup, via **upstart**: <br/>
