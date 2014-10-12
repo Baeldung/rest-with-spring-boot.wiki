@@ -1,19 +1,21 @@
 ## Setup Tomcat
 ```
-sudo su ubuntu
-/opt/tomcat/bin/catalina.sh stop
-sleep 1
-cd /opt/
-sudo rm -rf tomcat
-sudo wget http://apache.imsam.info/tomcat/tomcat-7/v7.0.42/bin/apache-tomcat-7.0.42.tar.gz
-sudo tar -xvf apache-tomcat-7.0.42.tar.gz
-sudo rm apache-tomcat-7.0.42.tar.gz
-sudo mv apache-tomcat-7.0.42 tomcat
-sudo mkdir -p /var/log/tomcat
-sudo mkdir -p /var/cache/tomcat
-sudo chown -Rf ubuntu:ubuntu /var/log/tomcat
-sudo chown -Rf ubuntu:ubuntu /var/cache/tomcat
-sudo chown -Rf ubuntu:ubuntu /opt/tomcat
+TOMCAT_INSTALL_DIR=/opt/uptake/tomcat/
+TOMCAT=apache-tomcat-7.0.56
+TOMCAT_URL=http://mirrors.ibiblio.org/apache/tomcat/tomcat-7/v7.0.56/bin/apache-tomcat-7.0.56.zip
+
+mkdir -p $TOMCAT_INSTALL_DIR
+cd $TOMCAT_INSTALL_DIR
+wget $TOMCAT_URL
+unzip $TOMCAT.zip
+rm $TOMCAT.zip
+chmod +x $TOMCAT_INSTALL_DIR/$TOMCAT/bin/*.sh
+rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/docs/
+rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/examples/
+rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/host-manager/
+
+// rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/manager/
+// note - necessary for remote deployments
 ```
 
 - automatically start on startup, via **upstart**: <br/>
