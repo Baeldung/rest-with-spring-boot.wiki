@@ -28,10 +28,10 @@ mv $TOMCAT_INSTALL_DIR/$TOMCAT/ $TOMCAT_INSTALL_DIR/tomcat/
 && echo 'respawn' \
 && echo 'respawn limit 10 5' \
 && echo '' \
-&& echo 'env JAVA_HOME=/usr/lib/jvm/java-7-oracle' \
-&& echo 'env JAVA_OPTIONS="-Djava.awt.headless=true -Xms512M -Xmx1024M -XX:MaxPermSize=256m -server -XX:+UseParallelGC"' \
-&& echo 'env JAVA_OPTS="-Djava.awt.headless=true -Xms512M -Xmx1024M -XX:MaxPermSize=256m -server -XX:+UseParallelGC"' \
-&& echo 'env CATALINA_OPTS="-Djava.awt.headless=true -Xms512M -Xmx1024M -XX:MaxPermSize=256m -server -XX:+UseParallelGC"' \
+&& echo 'env JAVA_HOME=/usr/lib/jvm/java-8-oracle' \
+&& echo 'env JAVA_OPTIONS="-Djava.awt.headless=true -Xms384M -Xmx768M -XX:MaxPermSize=128m -server -XX:+UseParallelGC"' \
+&& echo 'env JAVA_OPTS="-Djava.awt.headless=true -Xms384M -Xmx768M -XX:MaxPermSize=128m -server -XX:+UseParallelGC"' \
+&& echo 'env CATALINA_OPTS="-Djava.awt.headless=true -Xms384M -Xmx768M -XX:MaxPermSize=128m -server -XX:+UseParallelGC"' \
 && echo '' \
 && echo 'script' \
 && echo 'exec sudo -u ubuntu /opt/tomcat/bin/catalina.sh start' \
