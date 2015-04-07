@@ -1,8 +1,8 @@
 ## Setup Tomcat
 ```
 TOMCAT_INSTALL_DIR=/opt/
-TOMCAT=apache-tomcat-7.0.56
-TOMCAT_URL=http://mirrors.ibiblio.org/apache/tomcat/tomcat-7/v7.0.56/bin/apache-tomcat-7.0.56.zip
+TOMCAT=apache-tomcat-7.0.59
+TOMCAT_URL=http://mirrors.hostingromania.ro/apache.org/tomcat/tomcat-7/v7.0.59/bin/apache-tomcat-7.0.59.zip
 
 mkdir -p $TOMCAT_INSTALL_DIR
 cd $TOMCAT_INSTALL_DIR
@@ -14,7 +14,6 @@ rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/docs/
 rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/examples/
 rm -rf $TOMCAT_INSTALL_DIR/$TOMCAT/webapps/host-manager/
 
-- optional: 
 mv $TOMCAT_INSTALL_DIR/$TOMCAT/ $TOMCAT_INSTALL_DIR/tomcat/
 ```
 
