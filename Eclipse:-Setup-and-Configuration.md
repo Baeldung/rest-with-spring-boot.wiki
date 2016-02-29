@@ -2,7 +2,7 @@
 
 ## Eclipse Distro
 - recommended: Eclipse STS ([download](http://www.springsource.org/sts))
-- other options: Eclipse 3.x EE can also be used (but it requires some additional setup) <br/>
+- note that other Eclipse distributions can be used but they may require additional setup) <br/>
 
 
 ## Eclipse Plugins (already included in Eclipse STS)
@@ -12,27 +12,20 @@
 
 ## Eclipse Configuration <br/>
 ### set up Eclipse formatter
-- import [the code formatter from the course repository](https://github.com/eugenp/REST/tree/master/eclipse) into Eclipse (`Preferences - Java - Code Style - Formatter - Import`)
+- import [the code formatter from the course repository](https://github.com/eugenp/REST-With-Spring/tree/master/eclipse) into Eclipse (`Preferences - Java - Code Style - Formatter - Import`)
 
 
 ## Eclipse - Other TODOs
 
-### Eclipse - Define a new (Tomcat 7) server: <br/>
-- download and unarchive the latest Tomcat 7 distribution
+### Eclipse - Define a new (Tomcat 8) server: <br/>
+- download and unarchive the latest Tomcat 8 distribution
 
-- _Preferences - Server - Runtime Environment - Add - Apache Tomcat 7_ - point to the unarchived Tomcat 7 distribution
+- _Preferences - Server - Runtime Environment - Add - Apache Tomcat 8_ - point to the unarchived Tomcat 8 distribution
 - add the Servers view in Eclipse (Window - Show View - Servers)
-- create a new Server (rightclick - New - Server) and choose the Tomcat 7 Runtime Environment (defined above)
+- create a new Server (rightclick - New - Server) and choose the Tomcat 8 Runtime Environment (defined above)
 - Customize server (double click the server in the Servers view) 
 -- In the *Publishing* section - check _Never Publish Automatically_ <br/>
 -- In the *Timeouts* section -  set the _Start_ timeout to 90 sec <br/>
--- Open launch configuration: <br/>
---- in the Arguments tab - add to the VM Arguments: 
-```
--Xmx512m 
--XX:MaxPermSize=256m
--Dorg.apache.coyote.USE_CUSTOM_STATUS_MSG_IN_HEADER=true
-```
 
 
 ## Eclipse - Other TODOs
