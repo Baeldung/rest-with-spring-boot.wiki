@@ -1,5 +1,3 @@
-[[REST Security Overview]]
-
 ## Development Environment Setup and Ops
 * [[Eclipse: Setup and Configuration]]
 
