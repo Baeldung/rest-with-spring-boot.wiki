@@ -1,18 +1,8 @@
 [[REST Security Overview]]
 
-
-## REST API centric documentation
-* [[REST API: Guidelines]]
-* [[REST API: Query Language]]
-* [[REST API: Consuming Examples with `curl`]]
-
-* [[REST API: Documentation]]
-
-
 ## Development Environment Setup and Ops
-* [[Building and Running REST Security]]
 * [[Eclipse: Setup and Configuration]]
-* [[Deployment on Ubuntu]]
+
 
 ## Continuous Integration - Jenkins CI
 - Built on Cloudbees: <a href="https://rest-security.ci.cloudbees.com">REST Security Jenkins CI</a> 
