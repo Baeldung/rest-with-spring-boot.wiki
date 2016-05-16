@@ -3,14 +3,7 @@
 ## Eclipse Distro
 - recommended: Eclipse STS ([download](http://www.springsource.org/sts))
 
-
-## Eclipse Configuration <br/>
-
-### set up Eclipse formatter
-- import [the code formatter from the course repository](https://github.com/eugenp/REST-With-Spring/tree/master/eclipse) into Eclipse (`Preferences - Java - Code Style - Formatter - Import`)
-
-
-### Eclipse - Define a new (Tomcat 8) server: <br/>
+## Eclipse - Define a new (Tomcat 8) server: <br/>
 - download and unarchive the latest Tomcat 8 distribution
 
 - _Preferences - Server - Runtime Environment - Add - Apache Tomcat 8_ - point to the unarchived Tomcat 8 distribution
@@ -26,7 +19,13 @@
 - Import the project in to Eclipse
 
 
-### HTML
+
+# Formatters
+
+## Java
+- import [the code formatter from the course repository](https://github.com/eugenp/REST-With-Spring/tree/master/eclipse) into Eclipse (`Preferences - Java - Code Style - Formatter - Import`)
+
+## HTML
 - Menu: _Window > Preferences > Web > HTML Files > Editor_
 - **set**: `Line Width` to **180**
 - **check**: `Align final bracket in multi-line element tags`
@@ -35,7 +34,7 @@
 - **remove**: `input` from Inline Elements
 - **uncheck**: everything else (from the Formatting section)
 
-### XML
+## XML
 - Menu: _Window > Preferences > XML > XML Files > Editor_
 - **set**: `Line Width` to **180**
 - **check**: `Align final bracket in multi-line element tags`
