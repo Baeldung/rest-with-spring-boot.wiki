@@ -2,20 +2,13 @@
 
 ## Eclipse Distro
 - recommended: Eclipse STS ([download](http://www.springsource.org/sts))
-- note that other Eclipse distributions can be used but they may require additional setup) <br/>
-
-
-## Eclipse Plugins (already included in Eclipse STS)
-- the `m2e` plugin - [install URLs](http://eclipse.org/m2e/download/)
-- the `m2e-wtp` plugin (`m2e` plugin required for this) - [install URLs](http://www.eclipse.org/m2e-wtp/download/)
 
 
 ## Eclipse Configuration <br/>
+
 ### set up Eclipse formatter
 - import [the code formatter from the course repository](https://github.com/eugenp/REST-With-Spring/tree/master/eclipse) into Eclipse (`Preferences - Java - Code Style - Formatter - Import`)
 
-
-## Eclipse - Other TODOs
 
 ### Eclipse - Define a new (Tomcat 8) server: <br/>
 - download and unarchive the latest Tomcat 8 distribution
@@ -29,25 +22,9 @@
 
 
 ## Eclipse - Other TODOs
-- Define the JDK Eclipse uses (by default, Eclipse only has the JRE defined)
-- Import the project in to Eclipse using the menu option: _File > Import > General > Existing projects in to workspace_
+- Define the JDK Eclipse uses (by default, Eclipse may use the JRE if one exists on the system)
+- Import the project in to Eclipse
 
-
-## Eclipse - Editors Configuration
-### General
-- Menu: _Window > Preferences > General > Workspace_:
-    - **set**: `Text file encoding` to **UTF-8**
-    - **set**: `New text file line delimiter` to:
-        - **Default (UNIX)** on Linux or Mac
-        - **Default (Windows)** on Windows
-
-**Note:** use the combobox for encoding, do not enter the value from keyboard.
-
-**Note:** Eclipse **does not** honor the `New text file line delimiter` setting for files in `.settings` directory and always uses native line endings. Therefore to keep all the line endings in the repository consistent native line endings should be used. To keep Linux <-> Windows interoperability conversion will be performed by git. 
-
-### Java
-- Download: https://github.com/jasonkolb/Launchpad/tree/master/eclipse
-- Menu: _Window > Preferences > Java > Code Style > Formatter > Import_, choose the file downloaded above (same for the JS formatter)
 
 ### HTML
 - Menu: _Window > Preferences > Web > HTML Files > Editor_
