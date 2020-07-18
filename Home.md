@@ -6,15 +6,17 @@
 git clone https://github.com/eugenp/REST-With-Spring.git
 cd REST-With-Spring
 mvn clean install
-
+```
 ### Switch to a module branch:
+`
 git checkout module1
-
+`
 ### Start a lesson project:
+`
 cd m1-lesson4
 cd um-webapp
 mvn spring-boot:run
-
+`
 
 # Persistence
 By default, the project uses [the H2 in-memory DB](http://www.h2database.com/html/main.html) and - `persistence-h2.properties`.
