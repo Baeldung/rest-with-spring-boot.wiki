@@ -13,13 +13,13 @@ git checkout module1
 `
 ### Start a lesson project:
 ```
-cd m1-lesson4
+cd m1-lesson5
 cd um-webapp
 mvn spring-boot:run
 ```
 
 # Persistence
-By default, the project uses [the H2 in-memory DB](http://www.h2database.com/html/main.html) and - `persistence-h2.properties`.
+By default, most of the lesson projects use [the H2 in-memory DB](http://www.h2database.com/html/main.html) and - `persistence-h2.properties`.
 
 If you want to switch to - for example - MySQL - you'll need to specify a different property on startup:
 ```
